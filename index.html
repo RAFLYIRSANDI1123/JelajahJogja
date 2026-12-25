@@ -1,0 +1,432 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Jogja - 100 Tempat Belajar, Kuliner, Wisata, dan Nongkrong</title>
+  <link rel="icon" type="image/png" href="assets/logo-jelajah-jogja.png">
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,700;1,700&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&display=block" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="site-header">
+    <div class="container header-inner">
+      <a href="#beranda" class="brand-link" id="brandHomeLink" aria-label="Jelajah Jogja - Beranda">
+        <img
+          src="assets/logo-jelajah-jogja.png"
+          alt="Logo Jelajah Jogja"
+          class="brand-logo-img"
+          width="793"
+          height="249"
+        >
+      </a>
+
+      <nav class="main-nav" aria-label="Navigasi utama">
+        <a href="#jelajah" class="nav-link active" data-nav-cat="Semua">Jelajah</a>
+        <a href="#jelajah" class="nav-link" data-nav-cat="Kafe Belajar">Belajar</a>
+        <a href="#jelajah" class="nav-link" data-nav-cat="Kuliner">Kuliner</a>
+        <a href="#jelajah" class="nav-link" data-nav-cat="Wisata">Wisata</a>
+        <a href="#jelajah" class="nav-link" data-nav-cat="Santai">Nongkrong</a>
+      </nav>
+
+      <div class="header-actions">
+        <button type="button" id="headerFavBtn" class="fav-header-btn" aria-label="Lihat tempat favorit tersimpan" aria-pressed="false">
+          <span class="material-symbols-outlined" aria-hidden="true">favorite</span>
+          <span class="tabular-nums">Favorit (<span id="favCountBadge">0</span>)</span>
+        </button>
+        <button type="button" id="mobileMenuBtn" class="menu-icon-btn" aria-label="Buka menu navigasi" aria-expanded="false" aria-controls="mobileDrawerBackdrop">
+          <span class="material-symbols-outlined" aria-hidden="true">menu</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Mobile Navigation Drawer -->
+  <div id="mobileDrawerBackdrop" class="mobile-drawer-backdrop" role="dialog" aria-modal="true" aria-label="Menu navigasi" hidden>
+    <div class="mobile-drawer">
+      <div class="mobile-drawer-head">
+        <span class="mobile-drawer-title">Menu Jelajah</span>
+        <button type="button" id="mobileDrawerClose" class="menu-icon-btn" aria-label="Tutup menu">
+          <span class="material-symbols-outlined" aria-hidden="true">close</span>
+        </button>
+      </div>
+      <div class="mobile-drawer-links">
+        <a href="#kuis-jelajah" class="mobile-drawer-link" data-drawer-action="quiz">
+          <span>Kuis 3 Langkah</span>
+          <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+        </a>
+        <a href="#jelajah" class="mobile-drawer-link" data-nav-cat="Semua">
+          <span>Semua 100 Tempat</span>
+          <span class="material-symbols-outlined" aria-hidden="true">explore</span>
+        </a>
+        <a href="#jelajah" class="mobile-drawer-link" data-nav-cat="Kafe Belajar">
+          <span>25 Belajar</span>
+          <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+        </a>
+        <a href="#jelajah" class="mobile-drawer-link" data-nav-cat="Kuliner">
+          <span>25 Kuliner</span>
+          <span class="material-symbols-outlined" aria-hidden="true">restaurant</span>
+        </a>
+        <a href="#jelajah" class="mobile-drawer-link" data-nav-cat="Wisata">
+          <span>25 Wisata</span>
+          <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+        </a>
+        <a href="#jelajah" class="mobile-drawer-link" data-nav-cat="Santai">
+          <span>25 Nongkrong</span>
+          <span class="material-symbols-outlined" aria-hidden="true">local_cafe</span>
+        </a>
+      </div>
+    </div>
+  </div>
+
+  <!-- Main Content -->
+  <main class="site-main">
+    <div class="container">
+
+      <!-- Home / Browse Stack -->
+      <div id="homeBrowseStack" class="main-stack">
+
+        <!-- Hero & Floating Quiz Bar -->
+        <section id="beranda" class="hero-section">
+          <div class="hero-grid">
+            <!-- Left Copy -->
+            <div class="hero-copy">
+              <div class="hero-eyebrow-row">
+                <span class="eyebrow-pill">
+                  <span class="material-symbols-outlined" aria-hidden="true">location_on</span>
+                  <span>Kurasi Yogyakarta · Gen Z</span>
+                </span>
+                <svg width="72" height="20" viewBox="0 0 72 20" fill="none" class="route-svg" aria-hidden="true">
+                  <path d="M2 14C18 4 38 4 64 12" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"></path>
+                </svg>
+                <span class="material-symbols-outlined hero-eyebrow-extra-icon" style="color: var(--primary); font-size: 18px;" aria-hidden="true">explore</span>
+              </div>
+
+              <h1 class="hero-title">
+                Hari ini,<br>
+                <span class="hero-title-accent">mau ke mana?</span>
+              </h1>
+
+              <p class="hero-subtitle">
+                100 tempat rekomended di Jogja untuk belajar, kuliner, wisata, dan nongkrong. Jawab kuis singkat 3 langkah, lihat alasan kecocokannya, lalu buka rute Google Maps.
+              </p>
+
+              <div class="hero-cta-row">
+                <a href="#kuis-jelajah" class="btn-primary-capsule">
+                  <span>Mulai Jelajah</span>
+                  <span class="btn-circle-arrow" aria-hidden="true">
+                    <span class="material-symbols-outlined" style="font-size: 18px;">arrow_forward</span>
+                  </span>
+                </a>
+                <span class="hero-note">100 tempat terkurasi · Tanpa iklan</span>
+              </div>
+            </div>
+
+            <!-- Right Organic Hero Image -->
+            <div class="hero-visual">
+              <div class="hero-image-frame">
+                <img
+                  src="assets/images/taman-sari.jpg"
+                  alt="Pemandangan arsitektur bersejarah Taman Sari Yogyakarta"
+                  width="800"
+                  height="600"
+                  fetchpriority="high"
+                >
+              </div>
+              <div class="hero-floating-card">
+                <span class="hero-floating-icon" aria-hidden="true">
+                  <span class="material-symbols-outlined">explore</span>
+                </span>
+                <div>
+                  <p class="hero-floating-title tabular-nums">100 Tempat Rekomended</p>
+                  <p class="hero-floating-sub tabular-nums">25 per kategori pilihan</p>
+                </div>
+              </div>
+            </div>
+          </div>
+
+          <!-- Floating White Capsule 3-Step Quiz Bar -->
+          <section id="kuis-jelajah" class="quiz-bar-card" aria-label="Kuis Rekomendasi 3 Langkah">
+            <div class="quiz-bar-head">
+              <div class="quiz-step-tabs" role="tablist" aria-label="Langkah kuis">
+                <button type="button" class="quiz-tab active" data-quiz-step="1" role="tab" aria-selected="true">
+                  <span class="material-symbols-outlined" aria-hidden="true">looks_one</span>
+                  <span>Suasana</span>
+                </button>
+                <button type="button" class="quiz-tab" data-quiz-step="2" role="tab" aria-selected="false">
+                  <span class="material-symbols-outlined" aria-hidden="true">looks_two</span>
+                  <span>Bujet</span>
+                </button>
+                <button type="button" class="quiz-tab" data-quiz-step="3" role="tab" aria-selected="false">
+                  <span class="material-symbols-outlined" aria-hidden="true">looks_three</span>
+                  <span>Kebutuhan</span>
+                </button>
+              </div>
+              <span class="quiz-hint">Pilih preferensimu untuk mendapat 1 utama dan 2 alternatif</span>
+            </div>
+
+            <form id="quizForm" class="quiz-fields-grid">
+              <div class="quiz-field is-focused-step" data-step-field="1">
+                <span class="material-symbols-outlined quiz-field-icon" aria-hidden="true">spa</span>
+                <div class="quiz-field-body">
+                  <label for="selectSuasana" class="quiz-field-label">Langkah 1 · Suasana</label>
+                  <select id="selectSuasana" class="quiz-select">
+                    <option value="tenang">Tenang</option>
+                    <option value="ramai">Ramai</option>
+                    <option value="estetik">Estetik</option>
+                    <option value="khas-jogja">Khas Jogja</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="quiz-field" data-step-field="2">
+                <span class="material-symbols-outlined quiz-field-icon" aria-hidden="true">account_balance_wallet</span>
+                <div class="quiz-field-body">
+                  <label for="selectBujet" class="quiz-field-label">Langkah 2 · Bujet</label>
+                  <select id="selectBujet" class="quiz-select">
+                    <option value="1">Hemat (Rp10rb - Rp35rb)</option>
+                    <option value="2">Sedang (Rp35rb - Rp75rb)</option>
+                    <option value="3">Longgar (&gt;Rp75rb)</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="quiz-field" data-step-field="3">
+                <span class="material-symbols-outlined quiz-field-icon" aria-hidden="true">local_cafe</span>
+                <div class="quiz-field-body">
+                  <label for="selectKebutuhan" class="quiz-field-label">Langkah 3 · Kebutuhan</label>
+                  <select id="selectKebutuhan" class="quiz-select">
+                    <option value="nugas">Nugas</option>
+                    <option value="makan">Makan</option>
+                    <option value="jalan-jalan">Jalan-jalan</option>
+                    <option value="santai">Santai</option>
+                  </select>
+                </div>
+              </div>
+
+              <div class="quiz-field quiz-submit-wrap" data-step-field="4">
+                <span class="material-symbols-outlined quiz-field-icon" aria-hidden="true">category</span>
+                <div class="quiz-field-body">
+                  <label for="selectKategori" class="quiz-field-label">Kategori</label>
+                  <select id="selectKategori" class="quiz-select">
+                    <option value="Semua">Semua 100</option>
+                    <option value="Kafe Belajar">Belajar 25</option>
+                    <option value="Kuliner">Kuliner 25</option>
+                    <option value="Wisata">Wisata 25</option>
+                    <option value="Santai">Nongkrong 25</option>
+                  </select>
+                </div>
+                <button type="submit" id="quizSubmitBtn" class="quiz-submit-circle" aria-label="Lihat Rekomendasi Tempat">
+                  <span class="material-symbols-outlined" aria-hidden="true">search</span>
+                  <span class="quiz-submit-label-mobile">Lihat Rekomendasi</span>
+                </button>
+              </div>
+            </form>
+          </section>
+        </section>
+
+        <!-- Summary Strip -->
+        <section class="summary-strip" aria-label="Ringkasan jumlah tempat per kategori">
+          <button type="button" class="summary-pill summary-pill-first" data-summary-cat="Semua">
+            <span class="summary-icon-badge" aria-hidden="true">
+              <span class="material-symbols-outlined">explore</span>
+            </span>
+            <span>
+              <span class="summary-title tabular-nums" style="display:block;">100 Tempat</span>
+              <span class="summary-sub" style="display:block;">Total kurasi</span>
+            </span>
+          </button>
+
+          <button type="button" class="summary-pill" data-summary-cat="Kafe Belajar">
+            <span class="summary-icon-badge" aria-hidden="true">
+              <span class="material-symbols-outlined">menu_book</span>
+            </span>
+            <span>
+              <span class="summary-title tabular-nums" style="display:block;">25 Belajar</span>
+              <span class="summary-sub" style="display:block;">Kafe &amp; ruang kerja</span>
+            </span>
+          </button>
+
+          <button type="button" class="summary-pill" data-summary-cat="Kuliner">
+            <span class="summary-icon-badge" aria-hidden="true">
+              <span class="material-symbols-outlined">restaurant</span>
+            </span>
+            <span>
+              <span class="summary-title tabular-nums" style="display:block;">25 Kuliner</span>
+              <span class="summary-sub" style="display:block;">Legendaris &amp; hemat</span>
+            </span>
+          </button>
+
+          <button type="button" class="summary-pill" data-summary-cat="Wisata">
+            <span class="summary-icon-badge" aria-hidden="true">
+              <span class="material-symbols-outlined">photo_camera</span>
+            </span>
+            <span>
+              <span class="summary-title tabular-nums" style="display:block;">25 Wisata</span>
+              <span class="summary-sub" style="display:block;">Budaya &amp; alam</span>
+            </span>
+          </button>
+
+          <button type="button" class="summary-pill" data-summary-cat="Santai">
+            <span class="summary-icon-badge" aria-hidden="true">
+              <span class="material-symbols-outlined">local_cafe</span>
+            </span>
+            <span>
+              <span class="summary-title tabular-nums" style="display:block;">25 Nongkrong</span>
+              <span class="summary-sub" style="display:block;">Senja &amp; malam</span>
+            </span>
+          </button>
+        </section>
+
+        <!-- Recommendations Result Section -->
+        <section id="rekomendasi" class="recommendations-section" aria-label="Hasil Rekomendasi Kuis" hidden>
+          <div class="section-head-row">
+            <div>
+              <span class="section-eyebrow">Hasil Kuis 3 Langkah</span>
+              <h2 class="section-heading">
+                Rekomendasi <span class="hero-title-accent">paling pas</span> untukmu
+              </h2>
+            </div>
+            <button type="button" id="editQuizBtn" class="btn-outline-pill">
+              <span class="material-symbols-outlined" style="color: var(--primary); font-size: 18px;" aria-hidden="true">refresh</span>
+              <span>Ubah Jawaban Kuis</span>
+            </button>
+          </div>
+
+          <div id="quizAnswerChips" class="quiz-summary-chips"></div>
+          <div id="primaryRecSlot"></div>
+
+          <div>
+            <h3 class="section-heading-sm" style="margin-bottom: 16px;">2 Alternatif yang Juga Cocok</h3>
+            <div id="alternativesSlot" class="alt-grid-2"></div>
+          </div>
+        </section>
+
+        <!-- Featured Places Section -->
+        <section id="unggulan" class="main-stack" style="gap: 20px;" aria-label="Tempat Unggulan Jogja">
+          <div class="section-head-row">
+            <div class="section-title-wrap">
+              <h2 class="section-heading">Tempat Unggulan Jogja</h2>
+              <svg width="56" height="16" viewBox="0 0 56 16" fill="none" class="route-svg" aria-hidden="true">
+                <path d="M2 10C16 2 34 2 52 10" stroke="currentColor" stroke-width="1.5" stroke-dasharray="4 4" stroke-linecap="round"></path>
+              </svg>
+            </div>
+            <div class="header-actions">
+              <button type="button" id="featuredPrevBtn" class="btn-circle-icon" aria-label="Geser unggulan ke kiri">
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_back</span>
+              </button>
+              <button type="button" id="featuredNextBtn" class="btn-circle-icon" aria-label="Geser unggulan ke kanan">
+                <span class="material-symbols-outlined" aria-hidden="true">arrow_forward</span>
+              </button>
+              <a href="#jelajah" class="btn-outline-pill">
+                <span>Lihat Semua 100</span>
+                <span class="material-symbols-outlined" style="color: var(--primary); font-size: 18px;" aria-hidden="true">arrow_forward</span>
+              </a>
+            </div>
+          </div>
+
+          <div id="featuredGrid" class="places-grid-4"></div>
+        </section>
+
+        <!-- Explore 100 Places Section -->
+        <section id="jelajah" class="main-stack" style="gap: 24px;" aria-label="Jelajah 100 Tempat Terkurasi">
+          <div class="section-head-row">
+            <div>
+              <span class="section-eyebrow">Direktori Lengkap Yogyakarta</span>
+              <h2 class="section-heading">
+                Jelajah <span class="hero-title-accent">100 Tempat</span> Terkurasi
+              </h2>
+            </div>
+            <p id="resultCounter" class="hero-note tabular-nums" style="margin: 0;">Memuat daftar tempat...</p>
+          </div>
+
+          <div class="explore-controls">
+            <form id="exploreSearchForm" class="search-bar-form" role="search">
+              <span class="material-symbols-outlined" aria-hidden="true">search</span>
+              <input
+                id="searchInput"
+                type="search"
+                class="search-input"
+                aria-label="Cari nama tempat atau kawasan"
+                placeholder="Cari nama tempat atau kawasan (mis. Seturan, Wijilan)..."
+              >
+            </form>
+
+            <div class="filter-chips-row" role="group" aria-label="Filter kategori">
+              <button type="button" class="cat-chip active" data-filter-cat="Semua">
+                <span>Semua 100</span>
+              </button>
+              <button type="button" class="cat-chip" data-filter-cat="Kafe Belajar">
+                <span class="material-symbols-outlined" aria-hidden="true">menu_book</span>
+                <span>Belajar 25</span>
+              </button>
+              <button type="button" class="cat-chip" data-filter-cat="Kuliner">
+                <span class="material-symbols-outlined" aria-hidden="true">restaurant</span>
+                <span>Kuliner 25</span>
+              </button>
+              <button type="button" class="cat-chip" data-filter-cat="Wisata">
+                <span class="material-symbols-outlined" aria-hidden="true">photo_camera</span>
+                <span>Wisata 25</span>
+              </button>
+              <button type="button" class="cat-chip" data-filter-cat="Santai">
+                <span class="material-symbols-outlined" aria-hidden="true">local_cafe</span>
+                <span>Nongkrong 25</span>
+              </button>
+            </div>
+          </div>
+
+          <div id="placesGrid" class="places-grid-4"></div>
+
+          <div id="emptyStateBox" class="empty-state-box" hidden>
+            <span class="material-symbols-outlined" aria-hidden="true">search_off</span>
+            <h3 class="section-heading-sm" id="emptyStateTitle">Tempat tidak ditemukan</h3>
+            <p class="hero-note" id="emptyStateDesc" style="margin: 0;">Coba kata kunci lain atau tampilkan semua kategori.</p>
+            <button type="button" id="resetFiltersBtn" class="btn-solid-pill">Tampilkan Semua 100 Tempat</button>
+          </div>
+
+          <div id="loadMoreWrap" class="load-more-wrap" hidden>
+            <button type="button" id="loadMoreBtn" class="btn-outline-pill">
+              <span>Tampilkan lebih banyak</span>
+              <span class="material-symbols-outlined" style="color: var(--primary); font-size: 18px;" aria-hidden="true">expand_more</span>
+            </button>
+          </div>
+        </section>
+
+      </div>
+
+      <!-- Detail View (Dedicated Split View matching Stitch 4_detail_tempat_desktop) -->
+      <section id="detailView" class="detail-view-section" aria-label="Detail Tempat" hidden>
+        <div class="detail-breadcrumb">
+          <button type="button" id="detailBackBtn" class="btn-outline-pill" style="min-height: 40px; padding: 6px 14px;">
+            <span class="material-symbols-outlined" style="color: var(--primary); font-size: 18px;" aria-hidden="true">arrow_back</span>
+            <span>Kembali</span>
+          </button>
+          <span id="detailBreadcrumbText">Jelajah / Kategori / Nama Tempat</span>
+        </div>
+
+        <div id="detailContentSlot"></div>
+      </section>
+
+    </div>
+  </main>
+
+  <!-- Footer -->
+  <footer class="site-footer">
+    <div class="container footer-inner">
+      <div class="footer-brand">
+        <img src="assets/logo-jelajah-jogja.png" alt="Jelajah Jogja" class="footer-logo-img" width="793" height="249" loading="lazy">
+        <span>100 tempat terkurasi di Yogyakarta</span>
+      </div>
+      <span>Harga dan jam buka adalah perkiraan. Cek lagi di Google Maps sebelum berangkat.</span>
+    </div>
+  </footer>
+
+  <script src="app.js"></script>
+</body>
+</html>

@@ -1,0 +1,494 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Jogja — Jelajah 100 Tempat</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004CCD',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F62FE',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#445BA1',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E6EEFF',
+        'on-secondary-container': '#003DA9',
+        'tertiary': '#0E7490',
+        'on-tertiary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F4F8FD',
+        'on-background': '#191B24',
+        'surface': '#F4F8FD',
+        'surface-dim': '#E2EAF5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#ECF3FC',
+        'surface-container': '#E6EFFA',
+        'surface-container-high': '#DCE7F5',
+        'surface-container-highest': '#D2DFF0',
+        'on-surface': '#191B24',
+        'surface-variant': '#E3ECF8',
+        'on-surface-variant': '#424656',
+        'outline': '#737687',
+        'outline-variant': '#D0DBEA',
+        'inverse-surface': '#191B24',
+        'inverse-on-surface': '#F4F8FD',
+        'inverse-primary': '#B4C5FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Header -->
+  <header class="w-full max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+    <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+      <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+      </span>
+      <div class="flex flex-col">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">Jelajah Jogja</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase tracking-wider">100 Kurasi Lokal</span>
+      </div>
+    </a>
+
+    <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+      <a href="#jelajah" class="font-label text-label-lg text-primary border-b-2 border-primary pb-gutter-xs">
+        <span data-design-text-token="label-lg">Jelajah</span>
+      </a>
+      <a href="#belajar" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Belajar</span>
+      </a>
+      <a href="#kuliner" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Kuliner</span>
+      </a>
+      <a href="#wisata" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Wisata</span>
+      </a>
+      <a href="#nongkrong" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Nongkrong</span>
+      </a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-sm shrink-0">
+      <button id="toggle-fav-only" type="button" aria-label="Filter tempat favorit tersimpan" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm text-on-surface hover:border-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">favorite</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Favorit (<span id="fav-count">2</span>)</span>
+      </button>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-lowest text-primary border border-outline-variant hover:bg-secondary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-7xl mx-auto px-gutter-lg pb-section flex flex-col gap-gutter-xl">
+
+    <!-- Header & Search Bar -->
+    <section class="pt-gutter-md flex flex-col gap-gutter-lg">
+      <div class="flex flex-wrap items-end justify-between gap-gutter-md">
+        <div>
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-primary">DIREKTORI LENGKAP YOGYAKARTA</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface mt-gutter-xs">
+            Jelajah <span class="italic text-primary">100 Tempat</span> Terkurasi
+          </h1>
+        </div>
+        <p id="result-counter" data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant tabular-nums">
+          Menampilkan 8 dari 100 tempat
+        </p>
+      </div>
+
+      <!-- Search + Category Filter Chips -->
+      <div class="flex flex-col lg:flex-row lg:items-center justify-between gap-gutter-md">
+        <form id="explore-search-form" data-component-id="searchbar-standard" data-component-type="searchbar" data-component-variant="standard" role="search" class="flex items-center gap-gutter-sm rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-xs shadow-sm w-full lg:max-w-md focus-within:border-primary">
+          <span class="material-symbols-outlined text-title-lg text-primary" aria-hidden="true">search</span>
+          <input id="explore-search-input" type="search" aria-label="Cari nama tempat atau kawasan" placeholder="Cari nama tempat atau kawasan (mis. Seturan, Wijilan)..." class="w-full border-0 bg-transparent text-body-md text-on-surface placeholder:text-on-surface-variant focus:ring-0">
+        </form>
+
+        <div class="flex flex-wrap items-center gap-gutter-sm" role="group" aria-label="Filter kategori">
+          <button type="button" data-cat="Semua" class="cat-chip rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm font-label text-label-md">
+            <span data-design-text-token="label-md">Semua 100</span>
+          </button>
+          <button type="button" data-cat="Belajar" class="cat-chip inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-gutter-md py-gutter-sm font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">menu_book</span>
+            <span data-design-text-token="label-md">Belajar 25</span>
+          </button>
+          <button type="button" data-cat="Kuliner" class="cat-chip inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-gutter-md py-gutter-sm font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">restaurant</span>
+            <span data-design-text-token="label-md">Kuliner 25</span>
+          </button>
+          <button type="button" data-cat="Wisata" class="cat-chip inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-gutter-md py-gutter-sm font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">photo_camera</span>
+            <span data-design-text-token="label-md">Wisata 25</span>
+          </button>
+          <button type="button" data-cat="Nongkrong" class="cat-chip inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant text-on-surface px-gutter-md py-gutter-sm font-label text-label-md hover:border-primary">
+            <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">local_cafe</span>
+            <span data-design-text-token="label-md">Nongkrong 25</span>
+          </button>
+        </div>
+      </div>
+    </section>
+
+    <!-- Grid of Places -->
+    <section aria-label="Daftar tempat Yogyakarta" class="flex flex-col gap-gutter-xl">
+      <div id="places-grid" class="grid grid-cols-1 sm:grid-cols-2 lg:grid-cols-4 gap-gutter-lg items-stretch">
+        <!-- Cards populated statically + enhanced by JS -->
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Belajar" data-name="Silol Kopi &amp; Eatery" data-area="Kotabaru" data-fav="true">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEiulCwqPtFU6eNGeZN6hSzfLoNBAuEIlmOla_xKo_AticqPDSUkJdGqkuSBh1NLk_Ltv1NohZ-O8IRQLsXI_odVx3v4KET4BT8KhIeApLGE3-E96KFRbcSFiz9yxnFD6w0pY5D1mOrD7penRFuM76LWuw1fTJzREFN3Cr7RQQAC9GerX2qdVMqGAkBiy3Bm45I-9iSJswOE0pzS2xH5TVHK2GqDfcTTdBZx8Aax8MejFZ_VE2W9SsYXweM1oS" alt="Silol Kopi &amp; Eatery Kotabaru" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Belajar</span>
+            <button type="button" aria-label="Simpan Silol Kopi &amp; Eatery ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Silol Kopi &amp; Eatery</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Kotabaru, Yogyakarta</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp22rb–Rp50rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Silol+Kopi+Eatery+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Belajar" data-name="Bento Kopi Seturan" data-area="Seturan" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZoXWS0J1RIzdrrAwniXOfQLtUOwdMg4MpSej49OuuBtZrIaokzC7brGDQugJOgd2BG17BmorAyX3ezCkrPYuOPb8aLM84SaxvlnwDPQs-g3knaunWPL9VOaRkANpGYUO1AXfL3xQZhAj8T3F1Yof4dx6mGSm-3NFE2cI2gzEY9_ISjOBVuA4ILpp8MC0F6QQzflJh52EePx0fmWmw6M-yb1MgjKJFkr7HYKKYKpIcjidJrjVv3ZtUDHeS" alt="Bento Kopi Seturan" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Belajar</span>
+            <button type="button" aria-label="Simpan Bento Kopi Seturan ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Bento Kopi Seturan</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Seturan, Sleman</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp15rb–Rp30rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Bento+Kopi+Seturan+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Kuliner" data-name="Gudeg Yu Djum Wijilan" data-area="Wijilan" data-fav="true">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAxs2pi0woILtqileqh488HoNU4cbRfTdlpUmH3PnUZ9bgLdIzifRXNquevzb9vqw7WLZpTyovSMSHb2TbFvRkaZCuWJwEYZ-SVTAq4ZsnwAHYp4w9_gMkfyyDSkG0Flj6xTPZCLMVYcDb6JhNo69YMwBeaJqBhqotYOJswpNM8hkNUpbBglYwZCds-BpjBu8p3OPGy02bE9Bl2BoWzoPZVo9RT3qS_monIZy-Fch3izElXb17bCa-cZRVh2w" alt="Gudeg Yu Djum Wijilan" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Kuliner</span>
+            <button type="button" aria-label="Simpan Gudeg Yu Djum Wijilan ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" style="font-variation-settings: &#39;FILL&#39; 1;" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Gudeg Yu Djum Wijilan</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Wijilan, Kraton</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp20rb–Rp45rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Gudeg+Yu+Djum+Wijilan+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Kuliner" data-name="Mie Gacoan Seturan" data-area="Seturan" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrC5laABH0DW4yyBHlVSYqS4-2WHcePhsqr-hJyx-kheSaCp4sVoRrz99uUCdJi-RUfuFzcKNiYR4oiczYGrT3WD4VT7ugWnznzlLXlGPP50wpyCNfmaGWj5oXMO0TdhJqEDISAZBqke1BvfeqgThGNzRAwE3hFIemebnXJEYGD0FUONIWL8Bm4SSLV5NiK-wUBZqNsGOfn7gJvkECdRiAHKU-n19MCJe_ajO7-YXgP_ank6wN_p8mxksmWWJ3NdiNeimQ" alt="Mie Gacoan Seturan" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Kuliner</span>
+            <button type="button" aria-label="Simpan Mie Gacoan Seturan ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Mie Gacoan Seturan</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Seturan, Depok</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp12rb–Rp25rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Mie+Gacoan+Seturan+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Wisata" data-name="Malioboro &amp; Titik Nol Kilometer" data-area="Malioboro" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrBOGzCpJoI7kponTm7x7BXEGqt77zRStXYRH2pFIT1A886Alo_g_FGqSvU3PI0Z0azTxHawvoHvs1dMUUKC-jO_iMbYhV9cEQG03ccD4DpuS0QjjWy_qiepWVzbfm2k8idnDbaRJ7ZpzkOT4I7Tvfu6nWOVtG6FvJ837-iSan7x_3OX4N3TBocUyU_PqQoO5piQwpJNAJ0P4qy4uq_VqalbNfB0YbQnjh_XbTXaX6Wblqmg5RdCmYE2ZA" alt="Malioboro &amp; Titik Nol Kilometer" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Wisata</span>
+            <button type="button" aria-label="Simpan Malioboro ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Malioboro &amp; Titik Nol</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Gedongtengen, Kota</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp0–Rp25rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Titik+Nol+Kilometer+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Wisata" data-name="Taman Sari" data-area="Kraton" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAvIpsUqOz8lT93e_SxjWIn_3pSnFeI98R3BC6ZIyq3WuqDIzkhgrQsrtQQJ-qhgkIHIEF_ebByTAJlkwduStibXE4zCrUQp4WQDae3XWfhYzQq9cWzkBHmycWMtVmufy-7PauDXIF12X9GD5V_KW6uHrC0xm0H0e_w_myledQPM9f1RcLVoI1sUzcJLtipL7D3KAXLwC3PCl3EW32kfXayp9Y-fl7ZiKYBu1Ni-RPkUs575CDK_V1D5w" alt="Taman Sari Yogyakarta" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Wisata</span>
+            <button type="button" aria-label="Simpan Taman Sari ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Taman Sari</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Patehan, Kraton</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp15rb–Rp25rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Taman+Sari+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Nongkrong" data-name="Alun-Alun Kidul" data-area="Kraton" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrD5GxuF1iliJ7tLkRKxwuvYuvIDTyKmGGP5KLOwPmx8n8YOW305nBqZpMtnliNTqI2QUx-dC0_8pgvLaXHN454qxLkakhky7NW2ooWpkcINQgMLjTrDxSF14GW5HlorSZFQ_2CfZXa25Nc7snbH7j3HswkwXze16j6lGnJhIhbAhlC-hucp9hPJHCR-pek-EztUTQpCEhe37shjYlhffKgMD2L0o2AVIi989N4W8hPZzEk3qAqa3ykOfT2Rdspdyg" alt="Alun-Alun Kidul Yogyakarta" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Nongkrong</span>
+            <button type="button" aria-label="Simpan Alun-Alun Kidul ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Alun-Alun Kidul</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Patehan, Kraton</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp10rb–Rp30rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Alun+Alun+Kidul+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="place-card bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full" data-category="Nongkrong" data-name="Obelix Hills" data-area="Prambanan" data-fav="false">
+          <div class="relative aspect-[4/3] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrDs-5qMSKYHeOOGIQYLt7J5MNJtcKAdB1rhtV4Gari-_lA25dhv4ol3JbRtNjEF3XufcRNp2xKdSru042ZUjZ8_k5UIr5vRA2x10YQmx2U3l1HWq5SP6V87KMvTLpQij7BNqfK8FOJkbaJLgTymMCyUZwCIRVuEkPxQHhIFb_4ni9uMkZDIaXh0FxbByUBQLlm30WfhUVgfifLezdkAfBgLbLpQ3NaQtaYxrvapiaV6wBZOp7KMutiboiBrtNQ" alt="Obelix Hills Yogyakarta" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">Nongkrong</span>
+            <button type="button" aria-label="Simpan Obelix Hills ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+            </button>
+          </div>
+          <div class="p-gutter-md flex flex-col justify-between flex-1 gap-gutter-md">
+            <div>
+              <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Obelix Hills</h2>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+                <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+                <span>Klumprit, Prambanan</span>
+              </p>
+            </div>
+            <div class="flex items-center justify-between gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <span data-design-text-token="label-sm" class="font-label text-label-sm text-on-surface tabular-nums">Perkiraan Rp25rb–Rp60rb</span>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Obelix+Hills+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs hover:bg-primary hover:text-on-primary">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md" class="font-label text-label-md">Maps</span>
+              </a>
+            </div>
+          </div>
+        </article>
+      </div>
+
+      <!-- Empty Search State (hidden by default) -->
+      <div id="empty-state" hidden class="bg-surface-container-lowest rounded-xl border border-outline-variant p-gutter-xl text-center flex flex-col items-center gap-gutter-md max-w-lg mx-auto">
+        <span class="inline-flex h-14 w-14 items-center justify-center rounded-full bg-secondary-container text-primary">
+          <span class="material-symbols-outlined text-headline-md" aria-hidden="true">search_off</span>
+        </span>
+        <h2 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Tempat tidak ditemukan</h2>
+        <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Coba kata kunci kawasan lain seperti Seturan, Palagan, Wijilan, atau Kraton.</p>
+        <button id="reset-search" type="button" class="rounded-full bg-primary text-on-primary px-gutter-lg py-gutter-sm font-label text-label-md">Reset Pencarian</button>
+      </div>
+
+      <!-- Load More Button -->
+      <div id="load-more-wrap" class="flex justify-center">
+        <button type="button" class="inline-flex items-center gap-gutter-sm rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-xl py-gutter-md text-on-surface hover:border-primary transition-colors duration-state-change">
+          <span data-design-text-token="label-lg" class="font-label text-label-lg">Tampilkan lebih banyak</span>
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">expand_more</span>
+        </button>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    const searchInput = document.getElementById('explore-search-input');
+    const cards = Array.from(document.querySelectorAll('.place-card'));
+    const counter = document.getElementById('result-counter');
+    const emptyState = document.getElementById('empty-state');
+    let activeCat = 'Semua';
+    let favOnly = false;
+
+    function filterCards() {
+      const q = (searchInput.value || '').toLowerCase().trim();
+      let visible = 0;
+      cards.forEach((card) => {
+        const matchCat = activeCat === 'Semua' || card.dataset.category === activeCat;
+        const matchFav = !favOnly || card.dataset.fav === 'true';
+        const matchText = !q || card.dataset.name.toLowerCase().includes(q) || card.dataset.area.toLowerCase().includes(q);
+        const show = matchCat && matchFav && matchText;
+        card.hidden = !show;
+        if (show) visible++;
+      });
+      counter.textContent = `Menampilkan ${visible} dari 100 tempat`;
+      emptyState.hidden = visible > 0;
+    }
+
+    document.querySelectorAll('.cat-chip').forEach((chip) => {
+      chip.addEventListener('click', () => {
+        activeCat = chip.dataset.cat;
+        document.querySelectorAll('.cat-chip').forEach((c) => {
+          c.classList.remove('bg-primary', 'text-on-primary');
+          c.classList.add('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+        });
+        chip.classList.add('bg-primary', 'text-on-primary');
+        chip.classList.remove('bg-surface-container-lowest', 'text-on-surface', 'border', 'border-outline-variant');
+        filterCards();
+      });
+    });
+
+    searchInput.addEventListener('input', filterCards);
+    document.getElementById('reset-search').addEventListener('click', () => {
+      searchInput.value = '';
+      activeCat = 'Semua';
+      favOnly = false;
+      filterCards();
+    });
+    document.getElementById('toggle-fav-only').addEventListener('click', () => {
+      favOnly = !favOnly;
+      filterCards();
+    });
+    document.querySelectorAll('.fav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const card = btn.closest('.place-card');
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const isFav = card.dataset.fav === 'true';
+        card.dataset.fav = String(!isFav);
+        icon.style.fontVariationSettings = isFav ? "'FILL' 0" : "'FILL' 1";
+        document.getElementById('fav-count').textContent = String(cards.filter((c) => c.dataset.fav === 'true').length);
+      });
+    });
+  </script>
+
+
+</body></html>

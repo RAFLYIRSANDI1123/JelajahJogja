@@ -1,0 +1,340 @@
+<!DOCTYPE html><html lang="id"><head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Jelajah Jogja — Hasil Rekomendasi</title>
+  <script src="https://cdn.tailwindcss.com?plugins=forms,container-queries"></script>
+  <script id="tailwind-config">/** @type {import('tailwindcss').Config} */
+globalThis.tailwind = globalThis.tailwind || {};
+globalThis.tailwind.config = {
+  darkMode: 'class',
+  theme: {
+    extend: {
+      colors: {
+        'primary': '#004CCD',
+        'on-primary': '#FFFFFF',
+        'primary-container': '#0F62FE',
+        'on-primary-container': '#FFFFFF',
+        'secondary': '#445BA1',
+        'on-secondary': '#FFFFFF',
+        'secondary-container': '#E6EEFF',
+        'on-secondary-container': '#003DA9',
+        'tertiary': '#0E7490',
+        'on-tertiary': '#FFFFFF',
+        'error': '#BA1A1A',
+        'on-error': '#FFFFFF',
+        'error-container': '#FFDAD6',
+        'on-error-container': '#93000A',
+        'background': '#F4F8FD',
+        'on-background': '#191B24',
+        'surface': '#F4F8FD',
+        'surface-dim': '#E2EAF5',
+        'surface-bright': '#FFFFFF',
+        'surface-container-lowest': '#FFFFFF',
+        'surface-container-low': '#ECF3FC',
+        'surface-container': '#E6EFFA',
+        'surface-container-high': '#DCE7F5',
+        'surface-container-highest': '#D2DFF0',
+        'on-surface': '#191B24',
+        'surface-variant': '#E3ECF8',
+        'on-surface-variant': '#424656',
+        'outline': '#737687',
+        'outline-variant': '#D0DBEA',
+        'inverse-surface': '#191B24',
+        'inverse-on-surface': '#F4F8FD',
+        'inverse-primary': '#B4C5FF',
+      },
+      borderRadius: {
+        'sm': '8px',
+        'DEFAULT': '12px',
+        'md': '16px',
+        'lg': '24px',
+        'xl': '32px',
+        'full': '9999px',
+      },
+      spacing: {
+        'gutter-xs': '4px',
+        'gutter-sm': '8px',
+        'gutter-md': '16px',
+        'gutter-lg': '24px',
+        'gutter-xl': '32px',
+        'section': '48px',
+        'page-margin': '24px',
+      },
+      fontFamily: {
+        'display': ['"Playfair"', 'sans-serif'],
+        'headline': ['"Playfair"', 'sans-serif'],
+        'title': ['"Alata"', 'sans-serif'],
+        'body': ['"Alata"', 'sans-serif'],
+        'label': ['"Alata"', 'sans-serif'],
+      },
+      fontSize: {
+        'display-lg': ['56px', { lineHeight: '64px', letterSpacing: '-0.5px', fontWeight: '700' }],
+        'display-lg-mobile': ['32px', { lineHeight: '40px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg': ['36px', { lineHeight: '44px', letterSpacing: '-0.25px', fontWeight: '700' }],
+        'headline-lg-mobile': ['28px', { lineHeight: '34px', letterSpacing: '-0.2px', fontWeight: '700' }],
+        'headline-md': ['24px', { lineHeight: '32px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-lg': ['20px', { lineHeight: '28px', letterSpacing: '0px', fontWeight: '400' }],
+        'title-md': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-lg': ['16px', { lineHeight: '24px', letterSpacing: '0px', fontWeight: '400' }],
+        'body-md': ['14px', { lineHeight: '22px', letterSpacing: '0px', fontWeight: '400' }],
+        'label-lg': ['14px', { lineHeight: '20px', letterSpacing: '0.1px', fontWeight: '400' }],
+        'label-md': ['12px', { lineHeight: '16px', letterSpacing: '0.5px', fontWeight: '400' }],
+        'label-sm': ['12px', { lineHeight: '16px', letterSpacing: '0.6px', fontWeight: '500' }],
+      },
+      transitionDuration: {
+        'state-change': '120ms',
+        'surface-enter': '240ms',
+      },
+      transitionDelay: {
+        'state-change': '0ms',
+        'surface-enter': '0ms',
+      },
+      transitionTimingFunction: {
+        'state-change': 'ease-out',
+        'surface-enter': 'cubic-bezier(0.2, 0, 0, 1)',
+      },
+    },
+  },
+};
+if (typeof module !== 'undefined') module.exports = globalThis.tailwind.config;
+</script>
+  <link href="https://fonts.googleapis.com/css2?family=Playfair:ital,wght@0,700;1,700&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Alata&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Red+Hat+Mono:wght@500&amp;display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Material+Symbols+Outlined:wght,FILL@300,0..1&amp;display=block" rel="stylesheet">
+  <style>
+    .material-symbols-outlined { display: inline-block; width: 1em; height: 1em; line-height: 1 !important; box-sizing: content-box; overflow: hidden; white-space: nowrap; direction: ltr; vertical-align: middle; }
+    [hidden] { display: none !important; }
+  </style>
+</head>
+<body class="bg-surface text-on-surface font-body min-h-[1024px] flex flex-col" data-stitch-vh="min-h-[1024px]===min-h-screen">
+
+  <!-- Shared Header -->
+  <header class="w-full max-w-7xl mx-auto px-gutter-lg py-gutter-md flex items-center justify-between gap-gutter-lg">
+    <a href="#" class="flex items-center gap-gutter-sm shrink-0">
+      <span class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-primary text-on-primary">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">explore</span>
+      </span>
+      <div class="flex flex-col">
+        <span data-design-text-token="title-lg" class="font-headline text-title-lg text-on-surface leading-none">Jelajah Jogja</span>
+        <span data-design-text-token="label-sm" class="font-label text-label-sm text-primary uppercase tracking-wider">100 Kurasi Lokal</span>
+      </div>
+    </a>
+
+    <nav aria-label="Navigasi utama" class="hidden md:flex items-center gap-gutter-lg">
+      <a href="#jelajah" class="font-label text-label-lg text-primary border-b-2 border-primary pb-gutter-xs">
+        <span data-design-text-token="label-lg">Jelajah</span>
+      </a>
+      <a href="#belajar" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Belajar</span>
+      </a>
+      <a href="#kuliner" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Kuliner</span>
+      </a>
+      <a href="#wisata" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Wisata</span>
+      </a>
+      <a href="#nongkrong" class="font-label text-label-lg text-on-surface-variant hover:text-primary transition-colors duration-state-change">
+        <span data-design-text-token="label-lg">Nongkrong</span>
+      </a>
+    </nav>
+
+    <div class="flex items-center gap-gutter-sm shrink-0">
+      <button type="button" aria-label="Lihat tempat favorit tersimpan" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm text-on-surface hover:border-primary transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">favorite</span>
+        <span data-design-text-token="label-md" class="font-label text-label-md tabular-nums">Favorit (3)</span>
+      </button>
+      <button data-component-id="button-icon" data-component-type="button" data-component-variant="icon" type="button" aria-label="Buka menu navigasi" class="inline-flex h-10 w-10 items-center justify-center rounded-full bg-surface-container-lowest text-primary border border-outline-variant hover:bg-secondary-container transition-colors duration-state-change">
+        <span class="material-symbols-outlined text-title-lg" aria-hidden="true">menu</span>
+      </button>
+    </div>
+  </header>
+
+  <main class="flex-1 w-full max-w-7xl mx-auto px-gutter-lg pb-section flex flex-col gap-gutter-xl">
+
+    <!-- Page Title + Quiz Answer Summary -->
+    <section class="pt-gutter-md flex flex-col gap-gutter-md">
+      <div class="flex flex-wrap items-center justify-between gap-gutter-md">
+        <div class="flex flex-col gap-gutter-xs">
+          <span data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-widest text-primary">HASIL KUIS 3 LANGKAH</span>
+          <h1 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">
+            Rekomendasi <span class="italic text-primary">paling pas</span> untukmu
+          </h1>
+        </div>
+        <button type="button" class="inline-flex items-center gap-gutter-xs rounded-full bg-surface-container-lowest border border-outline-variant px-gutter-md py-gutter-sm text-on-surface hover:border-primary transition-colors duration-state-change">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">refresh</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Ubah Jawaban Kuis</span>
+        </button>
+      </div>
+
+      <!-- Selected Quiz Chips -->
+      <div class="flex flex-wrap items-center gap-gutter-sm">
+        <span class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-on-secondary-container px-gutter-md py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">spa</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Suasana: Tenang</span>
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-on-secondary-container px-gutter-md py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">account_balance_wallet</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Bujet: Hemat</span>
+        </span>
+        <span class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-on-secondary-container px-gutter-md py-gutter-xs">
+          <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">local_cafe</span>
+          <span data-design-text-token="label-md" class="font-label text-label-md">Kebutuhan: Nugas</span>
+        </span>
+      </div>
+    </section>
+
+    <!-- 1 Primary Recommendation -->
+    <section aria-label="Rekomendasi Utama" class="bg-surface-container-lowest rounded-xl overflow-hidden shadow-md border border-outline-variant grid grid-cols-1 lg:grid-cols-12">
+      <div class="lg:col-span-5 relative aspect-[4/3] lg:aspect-auto min-h-[280px]">
+        <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZoXWS0J1RIzdrrAwniXOfQLtUOwdMg4MpSej49OuuBtZrIaokzC7brGDQugJOgd2BG17BmorAyX3ezCkrPYuOPb8aLM84SaxvlnwDPQs-g3knaunWPL9VOaRkANpGYUO1AXfL3xQZhAj8T3F1Yof4dx6mGSm-3NFE2cI2gzEY9_ISjOBVuA4ILpp8MC0F6QQzflJh52EePx0fmWmw6M-yb1MgjKJFkr7HYKKYKpIcjidJrjVv3ZtUDHeS" alt="Ruang kerja terang dan asri di Ekologi Desk &amp; Coffee Yogyakarta" class="w-full h-full object-cover">
+        <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest text-primary px-gutter-md py-gutter-xs font-label text-label-md shadow-sm">
+          <span data-design-text-token="label-md">Rekomendasi Utama</span>
+        </span>
+        <button type="button" aria-label="Simpan Ekologi Desk &amp; Coffee ke favorit" class="fav-btn absolute top-gutter-md right-gutter-md h-10 w-10 rounded-full bg-surface-container-lowest text-primary flex items-center justify-center shadow-sm">
+          <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+        </button>
+      </div>
+
+      <div class="lg:col-span-7 p-gutter-xl flex flex-col justify-between gap-gutter-lg">
+        <div class="flex flex-col gap-gutter-md">
+          <div class="flex flex-wrap items-center justify-between gap-gutter-sm">
+            <span class="inline-flex items-center gap-gutter-xs rounded-full bg-secondary-container text-primary px-gutter-md py-gutter-xs">
+              <span class="material-symbols-outlined text-title-md" aria-hidden="true">menu_book</span>
+              <span data-design-text-token="label-md" class="font-label text-label-md">Belajar</span>
+            </span>
+            <span data-design-text-token="title-md" class="font-title text-title-md text-primary tabular-nums">Perkiraan Rp18.000–Rp35.000</span>
+          </div>
+
+          <div>
+            <h2 data-design-text-token="headline-lg" class="font-headline text-headline-lg text-on-surface">Ekologi Desk &amp; Coffee</h2>
+            <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant flex items-center gap-gutter-xs mt-gutter-xs">
+              <span class="material-symbols-outlined text-title-md text-primary" aria-hidden="true">location_on</span>
+              <span>Condongcatur, Sleman · Buka 08.00–23.00 WIB</span>
+            </p>
+          </div>
+
+          <!-- Transparent Match Reasons -->
+          <div class="bg-surface-container-low rounded-lg p-gutter-md flex flex-col gap-gutter-sm">
+            <p data-design-text-token="label-md" class="font-label text-label-md uppercase tracking-wider text-primary">Alasan Kecocokan</p>
+            <ul class="flex flex-col gap-gutter-sm">
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-primary mt-0.5" aria-hidden="true">local_cafe</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Kebutuhan Nugas:</strong> Meja kerja luas, Wi-Fi stabil, dan colokan di tiap sudut.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-primary mt-0.5" aria-hidden="true">spa</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Suasana Tenang:</strong> Pencahayaan alami dan akustik nyaman untuk fokus skripsi.</span>
+              </li>
+              <li class="flex items-start gap-gutter-sm">
+                <span class="material-symbols-outlined text-title-md text-primary mt-0.5" aria-hidden="true">account_balance_wallet</span>
+                <span data-design-text-token="body-md" class="font-body text-body-md text-on-surface"><strong>Bujet Hemat:</strong> Menu kopi dan camilan ramah kantong mahasiswa mulai Rp18.000.</span>
+              </li>
+            </ul>
+          </div>
+        </div>
+
+        <div class="flex flex-wrap items-center gap-gutter-md pt-gutter-sm border-t border-outline-variant">
+          <a href="#detail" data-component-id="button-secondary" data-component-type="button" data-component-variant="secondary" class="inline-flex items-center justify-center gap-gutter-sm rounded-full border border-outline-variant bg-surface-container-lowest px-gutter-lg py-gutter-sm text-on-surface hover:border-primary transition-colors duration-state-change">
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Lihat Detail</span>
+          </a>
+          <a href="https://www.google.com/maps/search/?api=1&amp;query=Ekologi+Desk+Coffee+Yogyakarta" target="_blank" rel="noopener" data-component-id="button-with-icon" data-component-type="button" data-component-variant="with-icon" class="inline-flex items-center justify-center gap-gutter-sm rounded-full bg-primary px-gutter-lg py-gutter-sm text-on-primary hover:bg-primary-container transition-colors duration-state-change">
+            <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+            <span data-design-text-token="label-lg" class="font-label text-label-lg">Buka Rute di Google Maps</span>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2 Alternatives -->
+    <section class="flex flex-col gap-gutter-lg">
+      <h2 data-design-text-token="headline-md" class="font-title text-headline-md text-on-surface">2 Alternatif yang Juga Cocok</h2>
+
+      <div class="grid grid-cols-1 md:grid-cols-2 gap-gutter-lg items-stretch">
+        <!-- Alternative 1 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full">
+          <div class="relative aspect-[16/9] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrCEiulCwqPtFU6eNGeZN6hSzfLoNBAuEIlmOla_xKo_AticqPDSUkJdGqkuSBh1NLk_Ltv1NohZ-O8IRQLsXI_odVx3v4KET4BT8KhIeApLGE3-E96KFRbcSFiz9yxnFD6w0pY5D1mOrD7penRFuM76LWuw1fTJzREFN3Cr7RQQAC9GerX2qdVMqGAkBiy3Bm45I-9iSJswOE0pzS2xH5TVHK2GqDfcTTdBZx8Aax8MejFZ_VE2W9SsYXweM1oS" alt="Suasana belajar di Peacock Coffee Palagan" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Alternatif 1 · Belajar</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Peacock Coffee Palagan</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Palagan, Sleman · Perkiraan Rp20.000–Rp45.000</p>
+                </div>
+                <button type="button" aria-label="Simpan Peacock Coffee Palagan ke favorit" class="fav-btn h-10 w-10 shrink-0 rounded-full border border-outline-variant text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant bg-surface-container-low rounded-md p-gutter-md">
+                <strong>Cocok karena:</strong> Buka pagi hingga larut, area indoor tenang untuk nugas, dan pilihan kopi manual brew dengan harga terjangkau.
+              </p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <a href="#detail" class="rounded-full border border-outline-variant px-gutter-md py-gutter-sm font-label text-label-md text-on-surface hover:border-primary">
+                <span data-design-text-token="label-md">Lihat Detail</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Peacock+Coffee+Palagan+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm font-label text-label-md hover:bg-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md">Buka Rute di Google Maps</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+
+        <!-- Alternative 2 -->
+        <article data-component-id="card-action" data-component-type="card" data-component-variant="action" class="bg-surface-container-lowest rounded-lg overflow-hidden shadow-sm border border-outline-variant flex flex-col justify-between h-full">
+          <div class="relative aspect-[16/9] w-full overflow-hidden">
+            <img src="https://lh3.googleusercontent.com/aida/ALJJyrAZoXWS0J1RIzdrrAwniXOfQLtUOwdMg4MpSej49OuuBtZrIaokzC7brGDQugJOgd2BG17BmorAyX3ezCkrPYuOPb8aLM84SaxvlnwDPQs-g3knaunWPL9VOaRkANpGYUO1AXfL3xQZhAj8T3F1Yof4dx6mGSm-3NFE2cI2gzEY9_ISjOBVuA4ILpp8MC0F6QQzflJh52EePx0fmWmw6M-yb1MgjKJFkr7HYKKYKpIcjidJrjVv3ZtUDHeS" alt="Sudut baca buku di Blanco Coffee &amp; Books" class="w-full h-full object-cover">
+            <span class="absolute top-gutter-md left-gutter-md rounded-full bg-surface-container-lowest px-gutter-md py-gutter-xs text-primary font-label text-label-md">
+              <span data-design-text-token="label-md">Alternatif 2 · Belajar</span>
+            </span>
+          </div>
+          <div class="p-gutter-lg flex flex-col justify-between flex-1 gap-gutter-md">
+            <div class="flex flex-col gap-gutter-sm">
+              <div class="flex items-start justify-between gap-gutter-sm">
+                <div>
+                  <h3 data-design-text-token="title-lg" class="font-title text-title-lg text-on-surface">Blanco Coffee &amp; Books</h3>
+                  <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant">Kranggan, Yogyakarta · Perkiraan Rp20.000–Rp40.000</p>
+                </div>
+                <button type="button" aria-label="Simpan Blanco Coffee &amp; Books ke favorit" class="fav-btn h-10 w-10 shrink-0 rounded-full border border-outline-variant text-primary flex items-center justify-center">
+                  <span class="material-symbols-outlined text-title-md" aria-hidden="true">favorite</span>
+                </button>
+              </div>
+              <p data-design-text-token="body-md" class="font-body text-body-md text-on-surface-variant bg-surface-container-low rounded-md p-gutter-md">
+                <strong>Cocok karena:</strong> Suasana tenang bernuansa perpustakaan mini, dekat pusat kota, cocok untuk membaca dan mengerjakan tugas individu.
+              </p>
+            </div>
+            <footer class="flex flex-wrap items-center gap-gutter-sm pt-gutter-sm border-t border-outline-variant">
+              <a href="#detail" class="rounded-full border border-outline-variant px-gutter-md py-gutter-sm font-label text-label-md text-on-surface hover:border-primary">
+                <span data-design-text-token="label-md">Lihat Detail</span>
+              </a>
+              <a href="https://www.google.com/maps/search/?api=1&amp;query=Blanco+Coffee+Books+Yogyakarta" target="_blank" rel="noopener" class="inline-flex items-center gap-gutter-xs rounded-full bg-primary text-on-primary px-gutter-md py-gutter-sm font-label text-label-md hover:bg-primary-container">
+                <span class="material-symbols-outlined text-title-md" aria-hidden="true">directions</span>
+                <span data-design-text-token="label-md">Buka Rute di Google Maps</span>
+              </a>
+            </footer>
+          </div>
+        </article>
+      </div>
+    </section>
+
+  </main>
+
+  <script>
+    document.querySelectorAll('.fav-btn').forEach((btn) => {
+      btn.addEventListener('click', () => {
+        const icon = btn.querySelector('.material-symbols-outlined');
+        const active = btn.getAttribute('aria-pressed') === 'true';
+        btn.setAttribute('aria-pressed', String(!active));
+        icon.style.fontVariationSettings = active ? "'FILL' 0" : "'FILL' 1";
+      });
+    });
+  </script>
+
+
+</body></html>

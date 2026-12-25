@@ -1,0 +1,3097 @@
+{
+  "meta": {
+    "namaProyek": "Jelajah Jogja",
+    "dibuat": "2026-12-23",
+    "diperbarui": "2026-12-24",
+    "totalTempat": 100,
+    "kategori": {
+      "Kafe Belajar": 25,
+      "Kuliner": 25,
+      "Wisata": 25,
+      "Santai": 25
+    },
+    "catatan": "32 tempat awal ditambah 68 tempat rekomended dari media sosial dan sumber web pada 24 Desember 2026. Harga dan jam buka perkiraan, cek lagi sebelum berangkat. mapsUrl membuka Google Maps di HP pengunjung.",
+    "sumber": [
+      "https://istekmulia.ac.id/tempat-nugas-buka-24-jam-jogja-mahasiswa/",
+      "https://www.bluebirdgroup.com/blog/kuliner-malam-jogja-24-jam-yang-enak-&-murah-JUL26-BB-18?lang=en",
+      "https://terkaitjogja.com/info-kuliner/tempat-makan-malam-jogja-suasan-nyaman/",
+      "https://www.indonesia.travel/id/id/travel-ideas/adventure/12-tempat-wisata-di-jogja-paling-terkenal-dan-murah",
+      "https://sekali.id/destinasi-atraksi/wisata-di-jogja/",
+      "https://www.goersapp.com/blog/wisata-malam-jogja/",
+      "https://www.telkomsel.com/en/jelajah/jelajah-nusantara/jelajah-jogja/heha-sky-view-jogja-melihat-jogja-dari-atap-langit",
+      "https://sekali.id/kuliner/cafe-24-jam-jogja/",
+      "https://exploreyogya.com/silol-kopi-eatery/",
+      "https://makanabiz.com/tempat-nongkrong-murah-favorit-mahasiswa-jogja-enak-kenyang-ramah-kantong/",
+      "https://www.instagram.com/reel/DU6787WE2HH/",
+      "https://hotelier.id/tempat-nongkrong-di-sleman/",
+      "https://yogya.co/lifestyle/9714/cafe-free-wifi-di-yogyakarta/",
+      "https://eatout.id/area/yogyakarta/masakan/nasi-goreng",
+      "https://ambarrukmo.com/tempat-makan-dekat-tugu-jogja/",
+      "https://www.grab.com/id/food-blog/kafe-24-jam-kuliner-malam-jogja-daftar-terbaik-menu-wajib-dan-tips-nongkrong-cara-pesan-pergi-dengan-grab",
+      "https://eatout.id/area/yogyakarta/pilihan/buka-24-jam",
+      "https://id.trip.com/guide/food/hidden-gems-jogja.html",
+      "https://tempatmakan.id/gudeg-malam/",
+      "https://sekali.id/kuliner/gudeg-pawon-jogja/",
+      "https://haijogja.com/lezatnya-sate-klathak-pak-bari-kuliner-legendaris-yogyakarta",
+      "https://jogjadestinasi.com/wisata-kuliner/sate-klatak-di-bantul/",
+      "https://jelajahbantul.bantulkab.go.id/listings/1028225710-BakmiJawaMbahMo",
+      "https://haijogja.com/enak-dan-terjangkau-ini-7-rekomendasi-warung-bakmi-di-jogja-yang-wajib-kamu-coba",
+      "https://www.trac.astra.co.id/blog/travel/rekomendasi-kuliner-24-jam-jogja-makan-enak-kapan-saja/1443",
+      "https://jogjaasik.com/rekomendasi-kuliner-24-jam-di-jogja/",
+      "https://jogjarental.com/blog/artikel/harga-tiket-candi-prambanan-2026/",
+      "https://www.indonesia.travel/id/id/destination/java/yogyakarta/museum-sonobudoyo",
+      "https://travelyogya.com/benteng-vredeburg/",
+      "https://pariwisata.jogjakota.go.id/detail/index/43502/taman-pintar-yogyakarta--wisata-edukasi-interaktif-yang-menyenangkan-2025-10-09",
+      "https://sekali.id/destinasi-atraksi/liburan/tiket-masuk-taman-pintar-yogyakarta/",
+      "https://sekali.id/destinasi-atraksi/tiket-masuk-gembira-loka-zoo/",
+      "https://www.garudacitizen.com/tempat-wisata-malam-jogja/",
+      "https://lite.dailyadvent.com/detail/44309826260804id_id?uid=7d9aebda2c1af0e045e56844554304f2&country=id&language=id&category=sports&page=3",
+      "https://homestaydijogja.net/sarapan-di-prawirotaman",
+      "https://hotelier.id/taman-pelangi-jogja-2/",
+      "https://genvoice.id/21-05-2026/20-tempat-wisata-yogyakarta-2026-yang-hits-kekinian-dan-instagramable",
+      "https://www.telkomsel.com/jelajah/jelajah-nusantara/jelajah-jogja/sindu-kusuma-edupark-panduan-lengkap-tiket-dan-wahana-seru",
+      "https://www.traveloka.com/id-id/explore/destination/hutan-pinus-pengger-yogyakarta-acc/395070",
+      "https://happytour.id/wisata-jogja-hutan-pinus-pengger/"
+    ],
+    "judul": "Jelajah Jogja 100 Tempat"
+  },
+  "places": [
+    {
+      "id": "peacock-coffee-palagan",
+      "name": "Peacock Coffee Palagan",
+      "category": "Kafe Belajar",
+      "area": "Palagan, Sleman",
+      "address": "Jl. Palagan Tentara Pelajar, Sleman, DI Yogyakarta",
+      "description": "Kafe 24 jam yang tenang dan estetik, favorit mahasiswa untuk coding dan mengerjakan tugas sampai larut. Colokan tersedia di banyak meja dan Wi-Fi-nya stabil.",
+      "priceMin": 18000,
+      "priceMax": 32000,
+      "priceLabel": "Rp18–32 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam",
+      "bestTime": "Siang sampai malam, terutama saat butuh fokus",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan di meja",
+        "AC",
+        "Buka 24 jam"
+      ],
+      "image": "peacock-coffee-palagan.jpg",
+      "mapsQuery": "Peacock Coffee Palagan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Peacock%20Coffee%20Palagan%20Yogyakarta"
+    },
+    {
+      "id": "ekologi-desk-coffee",
+      "name": "Ekologi Desk & Coffee",
+      "category": "Kafe Belajar",
+      "area": "Condongcatur, Sleman",
+      "address": "Jl. Gambir 4, Karang Gayam, Condongcatur, Depok, Sleman, DI Yogyakarta",
+      "description": "Perpaduan kafe hijau yang asri dan ruang kerja bersama. Meja luas dan suasananya kondusif, cocok untuk belajar sendiri maupun diskusi kelompok kecil.",
+      "priceMin": 20000,
+      "priceMax": 35000,
+      "priceLabel": "Rp20–35 ribu",
+      "budgetLevel": 2,
+      "hours": "Cek jam terbaru sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "nugas",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi cepat",
+        "Meja luas",
+        "Area hijau",
+        "Cocok diskusi"
+      ],
+      "image": "ekologi-desk-coffee.jpg",
+      "mapsQuery": "Ekologi Desk and Coffee Condongcatur Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ekologi%20Desk%20and%20Coffee%20Condongcatur%20Yogyakarta"
+    },
+    {
+      "id": "blanco-coffee-books",
+      "name": "Blanco Coffee & Books",
+      "category": "Kafe Belajar",
+      "area": "Kranggan, Kota Yogyakarta",
+      "address": "Jl. Kranggan No. 30, Cokrodiningratan, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Kafe buku dengan suasana hening untuk membaca dan merevisi tulisan. Pilihan tepat kalau kamu butuh tempat tenang di tengah kota.",
+      "priceMin": 18000,
+      "priceMax": 30000,
+      "priceLabel": "Rp18–30 ribu",
+      "budgetLevel": 2,
+      "hours": "Cek jam terbaru sebelum berangkat",
+      "bestTime": "Siang sampai sore",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "nugas",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Koleksi buku",
+        "Suasana hening"
+      ],
+      "image": "blanco-coffee-books.jpg",
+      "mapsQuery": "Blanco Coffee and Books Kranggan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Blanco%20Coffee%20and%20Books%20Kranggan%20Yogyakarta"
+    },
+    {
+      "id": "silol-kopi-eatery",
+      "name": "Silol Kopi & Eatery",
+      "category": "Kafe Belajar",
+      "area": "Kotabaru, Kota Yogyakarta",
+      "address": "Jl. Suroto No. 7, Kotabaru, Gondokusuman, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Kafe tiga lantai di tengah kota yang buka 24 jam, luas untuk belajar sendiri maupun diskusi kelompok. Ada Wi-Fi, colokan, area rooftop, dan menu makanan berat kalau nugasnya sampai larut.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25–50 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam",
+      "bestTime": "Siang sampai malam, enak juga buat deadline larut",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "nugas",
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Rooftop",
+        "Meeting room",
+        "Mushola",
+        "Buka 24 jam"
+      ],
+      "image": "silol-kopi-eatery.jpg",
+      "mapsQuery": "Silol Kopi and Eatery Kotabaru Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Silol%20Kopi%20and%20Eatery%20Kotabaru%20Yogyakarta"
+    },
+    {
+      "id": "bento-kopi-seturan",
+      "name": "Bento Kopi Seturan",
+      "category": "Kafe Belajar",
+      "area": "Seturan, Sleman",
+      "address": "Kledokan, Caturtunggal, Depok, Sleman, DI Yogyakarta",
+      "description": "Kedai kopi hemat favorit mahasiswa kawasan kampus Seturan, dengan area luas untuk nugas dan diskusi. Menu kopi dan makanan beratnya ramah kantong, jadi cocok untuk belajar lama tanpa boros.",
+      "priceMin": 10000,
+      "priceMax": 22000,
+      "priceLabel": "Rp10–22 ribu",
+      "budgetLevel": 1,
+      "hours": "Sekitar 07.00–24.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai malam, datang lebih awal untuk dapat colokan",
+      "mood": [
+        "ramai"
+      ],
+      "needs": [
+        "nugas",
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Area semi-outdoor",
+        "Makanan berat",
+        "Harga hemat"
+      ],
+      "image": "bento-kopi-seturan.jpg",
+      "mapsQuery": "Bento Kopi Seturan Kledokan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bento%20Kopi%20Seturan%20Kledokan%20Yogyakarta"
+    },
+    {
+      "id": "le-travail-coffee",
+      "name": "Le Travail Coffee",
+      "category": "Kafe Belajar",
+      "area": "Demangan, Kota Yogyakarta",
+      "address": "Jl. Laksda Adisucipto No. 19, Demangan, Gondokusuman, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Kafe minimalis modern dengan area kerja yang nyaman untuk mahasiswa dan pekerja. Interiornya terang dan rapi, enak untuk fokus mengerjakan tugas atau meeting santai.",
+      "priceMin": 20000,
+      "priceMax": 45000,
+      "priceLabel": "Rp20–45 ribu",
+      "budgetLevel": 2,
+      "hours": "Sekitar 09.00–01.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "nugas",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan listrik",
+        "AC",
+        "Area kerja"
+      ],
+      "image": "le-travail-coffee.jpg",
+      "mapsQuery": "Le Travail Coffee Demangan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Le%20Travail%20Coffee%20Demangan%20Yogyakarta"
+    },
+    {
+      "id": "loko-cafe-stasiun-tugu",
+      "name": "Loko Cafe Stasiun Tugu",
+      "category": "Kafe Belajar",
+      "area": "Stasiun Tugu, Kota Yogyakarta",
+      "address": "Jl. Pasar Kembang, Sosromenduran, Gedongtengen, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Kafe bertema kereta di kawasan Stasiun Tugu dan ujung Malioboro, dengan area duduk gerbong dan teras terbuka. Strategis untuk nugas atau menunggu kereta sambil ngopi di pusat kota.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25–50 ribu",
+      "budgetLevel": 2,
+      "hours": "Dilaporkan buka 24 jam, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "ramai",
+        "khas-jogja",
+        "estetik"
+      ],
+      "needs": [
+        "nugas",
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Area gerbong kereta",
+        "Area outdoor",
+        "Dekat Malioboro"
+      ],
+      "image": "loko-cafe-stasiun-tugu.jpg",
+      "mapsQuery": "Loko Cafe Stasiun Tugu Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Loko%20Cafe%20Stasiun%20Tugu%20Yogyakarta"
+    },
+    {
+      "id": "nuju-coffee-seturan",
+      "name": "Nuju Coffee Seturan",
+      "category": "Kafe Belajar",
+      "area": "Seturan, Sleman",
+      "address": "Jl. Seturan Raya, Kledokan, Caturtunggal, Depok, Sleman, DI Yogyakarta",
+      "description": "Kafe tiga lantai di koridor Seturan yang sering direkomendasikan untuk nugas dan kerja malam. Lantai ber-AC-nya nyaman untuk fokus, dan colokan tersedia di banyak meja.",
+      "priceMin": 15000,
+      "priceMax": 30000,
+      "priceLabel": "Rp15–30 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam",
+      "bestTime": "Siang sampai larut malam",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "nugas",
+        "santai"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan di meja",
+        "AC",
+        "Area semi-outdoor",
+        "Buka 24 jam"
+      ],
+      "image": "nuju-coffee-seturan.jpg",
+      "mapsQuery": "Nuju Coffee Seturan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Nuju%20Coffee%20Seturan%20Yogyakarta"
+    },
+    {
+      "id": "angkringan-kopi-joss-lik-man",
+      "name": "Angkringan Kopi Joss Lik Man",
+      "category": "Kuliner",
+      "area": "Stasiun Tugu, Kota Yogyakarta",
+      "address": "Jl. Wongsodirjan, Sosromenduran, Gedongtengen, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Angkringan legendaris di dekat Stasiun Tugu, tempat lahirnya kopi joss. Nasi kucing, sate-satean, dan obrolan santai dengan harga yang sangat ramah kantong mahasiswa.",
+      "priceMin": 8000,
+      "priceMax": 25000,
+      "priceLabel": "Rp8–25 ribu",
+      "budgetLevel": 1,
+      "hours": "Sore sampai larut malam",
+      "bestTime": "Malam hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Harga hemat",
+        "Kopi joss",
+        "Lesehan"
+      ],
+      "image": "angkringan-kopi-joss-lik-man.jpg",
+      "mapsQuery": "Angkringan Kopi Joss Lik Man Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Angkringan%20Kopi%20Joss%20Lik%20Man%20Yogyakarta"
+    },
+    {
+      "id": "gudeg-yu-djum-wijilan",
+      "name": "Gudeg Yu Djum Wijilan",
+      "category": "Kuliner",
+      "area": "Wijilan, Kraton",
+      "address": "Jl. Wijilan No. 167, Panembahan, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Gudeg legendaris sejak 1950-an di kawasan Wijilan dekat Keraton. Cocok untuk mengenalkan rasa khas Jogja ke teman yang baru pertama kali datang.",
+      "priceMin": 25000,
+      "priceMax": 60000,
+      "priceLabel": "Rp25–60 ribu",
+      "budgetLevel": 3,
+      "hours": "Pagi sampai malam, cek jam terbaru sebelum berangkat",
+      "bestTime": "Pagi atau siang",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Kuliner legendaris",
+        "Dekat Keraton"
+      ],
+      "image": "gudeg-yu-djum-wijilan.jpg",
+      "mapsQuery": "Gudeg Yu Djum Wijilan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Yu%20Djum%20Wijilan%20Yogyakarta"
+    },
+    {
+      "id": "mie-gacoan-seturan",
+      "name": "Mie Gacoan Seturan",
+      "category": "Kuliner",
+      "area": "Seturan, Sleman",
+      "address": "Kawasan Seturan, Depok, Sleman, DI Yogyakarta",
+      "description": "Mie pedas murah favorit mahasiswa di kawasan kampus Seturan. Tempatnya ramai dan cocok untuk makan bareng teman setelah kuliah.",
+      "priceMin": 10000,
+      "priceMax": 30000,
+      "priceLabel": "Rp10–30 ribu",
+      "budgetLevel": 1,
+      "hours": "Cek jam terbaru sebelum berangkat",
+      "bestTime": "Siang atau malam",
+      "mood": [
+        "ramai"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Harga hemat",
+        "Cocok rombongan",
+        "Level pedas"
+      ],
+      "image": "mie-gacoan-seturan.jpg",
+      "mapsQuery": "Mie Gacoan Seturan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mie%20Gacoan%20Seturan%20Yogyakarta"
+    },
+    {
+      "id": "gudeg-pawon",
+      "name": "Gudeg Pawon",
+      "category": "Kuliner",
+      "area": "Warungboto, Umbulharjo",
+      "address": "Jl. Prof. DR. Soepomo SH UH/IV No. 36, Warungboto, Umbulharjo, Kota Yogyakarta, DI Yogyakarta 55164",
+      "description": "Gudeg basah legendaris sejak 1958 yang dimasak dengan tungku kayu dan disajikan langsung dari dapur rumah pemiliknya. Antreannya terkenal, jadi datang lebih awal karena porsinya bisa habis sebelum jam tutup.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25–50 ribu",
+      "budgetLevel": 2,
+      "hours": "Sekitar 17.15–20.30 WIB, cek lagi sebelum berangkat karena jam bisa berubah",
+      "bestTime": "Sore menjelang malam, datang sebelum jam buka",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Gudeg tungku kayu",
+        "Antre di dapur",
+        "Kuliner legendaris"
+      ],
+      "image": "gudeg-pawon.jpg",
+      "mapsQuery": "Gudeg Pawon Warungboto Umbulharjo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Pawon%20Warungboto%20Umbulharjo%20Yogyakarta"
+    },
+    {
+      "id": "sate-klathak-pak-bari",
+      "name": "Sate Klathak Pak Bari",
+      "category": "Kuliner",
+      "area": "Pasar Wonokromo, Pleret, Bantul",
+      "address": "Pasar Wonokromo, Jl. Imogiri Timur No. 5, Wonokromo, Pleret, Kabupaten Bantul, DI Yogyakarta 55791",
+      "description": "Sate kambing bertusuk jeruji besi yang dibakar di dalam Pasar Wonokromo saat pasar sudah sepi. Selain sate klathak, ada tongseng, sate goreng, dan gulai untuk makan malam bareng teman.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25–50 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari sekitar 18.30–00.00 WIB",
+      "bestTime": "Malam hari, datang saat baru buka supaya tidak antre lama",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Sate klathak",
+        "Tongseng dan gulai",
+        "Kuliner malam"
+      ],
+      "image": "sate-klathak-pak-bari.jpg",
+      "mapsQuery": "Sate Klathak Pak Bari Pasar Wonokromo Pleret Bantul Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Klathak%20Pak%20Bari%20Pasar%20Wonokromo%20Pleret%20Bantul%20Yogyakarta"
+    },
+    {
+      "id": "bakmi-jawa-mbah-mo",
+      "name": "Bakmi Jawa Mbah Mo",
+      "category": "Kuliner",
+      "area": "Trirenggo, Bantul",
+      "address": "Jl. Parangtritis Km 11, Code, Trirenggo, Kecamatan Bantul, Kabupaten Bantul, DI Yogyakarta 55715",
+      "description": "Warung bakmi Jawa legendaris sejak sekitar 1986 di selatan Jogja, dimasak dengan tungku arang. Bakmi godhog dan gorengnya memakai telur bebek serta ayam kampung, cocok untuk makan malam yang mengenyangkan.",
+      "priceMin": 21000,
+      "priceMax": 27000,
+      "priceLabel": "Rp21–27 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari sekitar 17.00–23.00 WIB",
+      "bestTime": "Malam hari",
+      "mood": [
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "makan",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Bakmi godhog dan goreng",
+        "Tungku arang",
+        "Kuliner legendaris"
+      ],
+      "image": "bakmi-jawa-mbah-mo.jpg",
+      "mapsQuery": "Bakmi Jawa Mbah Mo Trirenggo Bantul Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Jawa%20Mbah%20Mo%20Trirenggo%20Bantul%20Yogyakarta"
+    },
+    {
+      "id": "ramintens-kitchen",
+      "name": "Raminten's Kitchen",
+      "category": "Kuliner",
+      "area": "Kotabaru, Gondokusuman",
+      "address": "Jl. Sabirin No. 2A, Kotabaru, Gondokusuman, Kota Yogyakarta, DI Yogyakarta 55224",
+      "description": "Restoran bernuansa Jawa di Kotabaru yang buka 24 jam dengan menu seperti ayam geprek, kupat tahu, dan aneka masakan Jawa. Tempatnya luas dan santai, cocok untuk makan rombongan kapan saja.",
+      "priceMin": 10000,
+      "priceMax": 50000,
+      "priceLabel": "Rp10–50 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam setiap hari",
+      "bestTime": "Kapan saja, terutama malam sampai dini hari",
+      "mood": [
+        "khas-jogja",
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Buka 24 jam",
+        "Menu masakan Jawa",
+        "Cocok rombongan"
+      ],
+      "image": "ramintens-kitchen.jpg",
+      "mapsQuery": "Raminten's Kitchen Kotabaru Gondokusuman Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Raminten%27s%20Kitchen%20Kotabaru%20Gondokusuman%20Yogyakarta"
+    },
+    {
+      "id": "warung-respati",
+      "name": "Warung Respati",
+      "category": "Kuliner",
+      "area": "Kaliurang, Depok, Sleman",
+      "address": "Jl. Kaliurang Km 5, Mangung, Caturtunggal, Depok, Kabupaten Sleman, DI Yogyakarta",
+      "description": "Warung ayam goreng dan iga bakar 24 jam dekat kawasan kampus yang jadi langganan mahasiswa. Kangkung goreng renyah dan dua pilihan sambalnya adalah ciri khas yang paling sering dicari.",
+      "priceMin": 15000,
+      "priceMax": 40000,
+      "priceLabel": "Rp15–40 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam setiap hari",
+      "bestTime": "Malam sampai dini hari, atau kapan saja saat lapar",
+      "mood": [
+        "ramai"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Buka 24 jam",
+        "Dekat kawasan kampus",
+        "Kangkung goreng"
+      ],
+      "image": "warung-respati.jpg",
+      "mapsQuery": "Warung Respati Kaliurang Depok Sleman Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Respati%20Kaliurang%20Depok%20Sleman%20Yogyakarta"
+    },
+    {
+      "id": "malioboro-titik-nol",
+      "name": "Malioboro & Titik Nol Kilometer",
+      "category": "Wisata",
+      "area": "Pusat Kota Yogyakarta",
+      "address": "Jl. Malioboro sampai Titik Nol Kilometer, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Ikon Jogja untuk jalan santai, foto-foto, dan menikmati suasana kota, terutama sore sampai malam. Gratis, cukup siapkan biaya parkir dan jajan.",
+      "priceMin": 0,
+      "priceMax": 20000,
+      "priceLabel": "Gratis–Rp20 ribu",
+      "budgetLevel": 1,
+      "hours": "Jalan umum, paling enak sore sampai malam",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "ramai",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Gratis",
+        "Spot foto",
+        "Kuliner malam"
+      ],
+      "image": "malioboro-titik-nol.jpg",
+      "mapsQuery": "Titik Nol Kilometer Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Titik%20Nol%20Kilometer%20Yogyakarta"
+    },
+    {
+      "id": "taman-sari",
+      "name": "Taman Sari",
+      "category": "Wisata",
+      "area": "Kraton, Kota Yogyakarta",
+      "address": "Kawasan Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Bekas taman kerajaan dengan kolam pemandian dan lorong bersejarah yang fotogenik. Datang pagi supaya tidak terlalu panas dan tidak terlalu ramai.",
+      "priceMin": 15000,
+      "priceMax": 15000,
+      "priceLabel": "Sekitar Rp15 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 09.00–15.00 WIB",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "estetik",
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Wisata sejarah"
+      ],
+      "image": "taman-sari.jpg",
+      "mapsQuery": "Taman Sari Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taman%20Sari%20Yogyakarta"
+    },
+    {
+      "id": "keraton-yogyakarta",
+      "name": "Keraton Yogyakarta",
+      "category": "Wisata",
+      "area": "Kraton, Kota Yogyakarta",
+      "address": "Jl. Rotowijayan No. 1, Panembahan, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Istana Sultan yang masih dihuni dan menjadi jantung budaya Jogja. Kunjungan pagi memberi kesempatan melihat suasana keraton dan pertunjukan seni tradisional.",
+      "priceMin": 15000,
+      "priceMax": 15000,
+      "priceLabel": "Sekitar Rp15 ribu",
+      "budgetLevel": 1,
+      "hours": "Selasa–Minggu 08.30–14.30 WIB, Senin tutup",
+      "bestTime": "Pagi hari, bukan hari Senin",
+      "mood": [
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Wisata budaya",
+        "Pertunjukan seni"
+      ],
+      "image": "keraton-yogyakarta.jpg",
+      "mapsQuery": "Keraton Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keraton%20Yogyakarta"
+    },
+    {
+      "id": "candi-prambanan",
+      "name": "Candi Prambanan",
+      "category": "Wisata",
+      "area": "Prambanan, Sleman",
+      "address": "Jl. Raya Solo-Yogyakarta No. 16, Kranggan, Bokoharjo, Prambanan, Sleman, DI Yogyakarta 55571",
+      "description": "Kompleks candi Hindu abad ke-9 dan situs Warisan Dunia UNESCO, dengan Candi Siwa, Brahma, dan Wisnu sebagai pusatnya. Satu tiket domestik juga mencakup Candi Lumbung, Bubrah, Sewu, dan Museum Prambanan, jadi siapkan waktu setengah hari.",
+      "priceMin": 50000,
+      "priceMax": 65000,
+      "priceLabel": "Rp50–65 ribu",
+      "budgetLevel": 3,
+      "hours": "Setiap hari, loket 06.30–17.00 WIB, area candi sampai 17.30 WIB. Zona 1 candi utama tutup Senin untuk perawatan",
+      "bestTime": "Pagi hari, bukan hari Senin",
+      "mood": [
+        "estetik",
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Situs UNESCO",
+        "Spot foto",
+        "Museum Prambanan",
+        "Area taman luas"
+      ],
+      "image": "candi-prambanan.jpg",
+      "mapsQuery": "Candi Prambanan Prambanan Sleman Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Candi+Prambanan+Prambanan+Sleman+Yogyakarta"
+    },
+    {
+      "id": "museum-sonobudoyo",
+      "name": "Museum Sonobudoyo",
+      "category": "Wisata",
+      "area": "Titik Nol Kilometer, Kota Yogyakarta",
+      "address": "Jl. Trikora/Pangurakan No. 6, Kota Yogyakarta, DI Yogyakarta 55122",
+      "description": "Museum negeri budaya Jawa di bangunan joglo dekat Titik Nol Kilometer, dengan koleksi wayang, batik, keris, dan naskah kuno. Tiketnya sangat terjangkau dan museum ini buka sampai malam, enak digabung dengan jalan sore di Malioboro.",
+      "priceMin": 10000,
+      "priceMax": 10000,
+      "priceLabel": "Sekitar Rp10 ribu",
+      "budgetLevel": 1,
+      "hours": "Selasa–Minggu 08.00–21.00 WIB, tiket terakhir 20.00 WIB, Senin tutup",
+      "bestTime": "Siang sampai malam, bukan hari Senin",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Koleksi budaya Jawa",
+        "Buka sampai malam",
+        "Dekat Titik Nol"
+      ],
+      "image": "museum-sonobudoyo.jpg",
+      "mapsQuery": "Museum Sonobudoyo Titik Nol Kilometer Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museum+Sonobudoyo+Titik+Nol+Kilometer+Yogyakarta"
+    },
+    {
+      "id": "museum-benteng-vredeburg",
+      "name": "Museum Benteng Vredeburg",
+      "category": "Wisata",
+      "area": "Titik Nol Kilometer, Kota Yogyakarta",
+      "address": "Jl. Margo Mulyo No. 6, Ngupasan, Gondomanan, Kota Yogyakarta, DI Yogyakarta 55121",
+      "description": "Benteng Belanda abad ke-18 di ujung selatan Malioboro yang kini menjadi museum perjuangan nasional dengan diorama sejarah. Tarif pelajar berlaku sampai mahasiswa, dan kunjungan sore akhir pekan memberi suasana benteng yang berbeda.",
+      "priceMin": 10000,
+      "priceMax": 25000,
+      "priceLabel": "Rp10–25 ribu",
+      "budgetLevel": 1,
+      "hours": "Selasa–Kamis 08.00–20.00 WIB, Jumat–Minggu 08.00–21.00 WIB, Senin tutup",
+      "bestTime": "Sore hari, bukan hari Senin",
+      "mood": [
+        "khas-jogja",
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Tarif pelajar sampai mahasiswa",
+        "Diorama sejarah",
+        "Dekat Malioboro",
+        "Buka sampai malam"
+      ],
+      "image": "museum-benteng-vredeburg.jpg",
+      "mapsQuery": "Museum Benteng Vredeburg Titik Nol Kilometer Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museum+Benteng+Vredeburg+Titik+Nol+Kilometer+Yogyakarta"
+    },
+    {
+      "id": "taman-pintar-yogyakarta",
+      "name": "Taman Pintar Yogyakarta",
+      "category": "Wisata",
+      "area": "Pusat Kota Yogyakarta",
+      "address": "Jl. Panembahan Senopati No. 1-3, Kota Yogyakarta, DI Yogyakarta 55122",
+      "description": "Taman sains edukasi interaktif di pusat kota, dengan Gedung Oval-Kotak, planetarium, dan wahana peraga yang dibayar terpisah per wahana. Kawasan dan playground-nya bebas biaya masuk, jadi kamu bisa menyesuaikan pengeluaran dengan wahana yang dipilih.",
+      "priceMin": 0,
+      "priceMax": 25000,
+      "priceLabel": "Gratis masuk kawasan, wahana sampai Rp25 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 08.30–16.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Wisata edukasi",
+        "Planetarium",
+        "Playground gratis",
+        "Dekat Malioboro"
+      ],
+      "image": "taman-pintar-yogyakarta.jpg",
+      "mapsQuery": "Taman Pintar Yogyakarta Pusat Kota Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taman+Pintar+Yogyakarta+Pusat+Kota+Yogyakarta"
+    },
+    {
+      "id": "gembira-loka-zoo",
+      "name": "Gembira Loka Zoo",
+      "category": "Wisata",
+      "area": "Kotagede, Kota Yogyakarta",
+      "address": "Jl. Kebun Raya No. 2, Rejowinangun, Kotagede, Kota Yogyakarta, DI Yogyakarta 55171",
+      "description": "Kebun binatang terbesar di Yogyakarta dengan zona satwa, presentasi edukasi, kereta keliling, dan kapal katamaran. Harganya lebih tinggi dari wisata kota lain, jadi paling pas direncanakan sebagai jalan-jalan setengah hari bareng teman.",
+      "priceMin": 70000,
+      "priceMax": 85000,
+      "priceLabel": "Rp70–85 ribu",
+      "budgetLevel": 3,
+      "hours": "Setiap hari 08.00–16.00 WIB. Tarif liburan bisa berlaku di hari kerja, cek lagi sebelum berangkat",
+      "bestTime": "Pagi hari di hari kerja",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Zona satwa",
+        "Presentasi edukasi satwa",
+        "Kereta keliling",
+        "Kapal katamaran"
+      ],
+      "image": "gembira-loka-zoo.jpg",
+      "mapsQuery": "Gembira Loka Zoo Kotagede Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gembira+Loka+Zoo+Kotagede+Yogyakarta"
+    },
+    {
+      "id": "alun-alun-kidul",
+      "name": "Alun-Alun Kidul",
+      "category": "Santai",
+      "area": "Selatan Keraton, Kota Yogyakarta",
+      "address": "Alun-Alun Kidul, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Ruang terbuka favorit untuk nongkrong malam: lesehan, jajanan, mobil gowes berlampu, dan tradisi masangin di antara dua pohon beringin.",
+      "priceMin": 0,
+      "priceMax": 30000,
+      "priceLabel": "Gratis–Rp30 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari, paling ramai malam hari",
+      "bestTime": "Malam hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "santai",
+        "makan",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Gratis",
+        "Jajanan malam",
+        "Lesehan",
+        "Masangin"
+      ],
+      "image": "alun-alun-kidul.jpg",
+      "mapsQuery": "Alun-Alun Kidul Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Alun-Alun%20Kidul%20Yogyakarta"
+    },
+    {
+      "id": "heha-sky-view",
+      "name": "HeHa Sky View",
+      "category": "Santai",
+      "area": "Patuk, Gunungkidul",
+      "address": "Jl. Dlingo-Patuk No. 2, Patuk, Gunungkidul, DI Yogyakarta",
+      "description": "Tempat melihat sunset dan lampu kota Jogja dari ketinggian, lengkap dengan spot foto dan kuliner. Cocok untuk jalan sore bareng teman, agak jauh dari pusat kota.",
+      "priceMin": 20000,
+      "priceMax": 60000,
+      "priceLabel": "Rp20–60 ribu",
+      "budgetLevel": 3,
+      "hours": "Sekitar 10.00–21.00 WIB, akhir pekan bisa lebih lama",
+      "bestTime": "Sore menjelang sunset sampai malam",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Pemandangan kota",
+        "Kuliner",
+        "Live music"
+      ],
+      "image": "heha-sky-view.jpg",
+      "mapsQuery": "HeHa Sky View Patuk Gunungkidul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=HeHa%20Sky%20View%20Patuk%20Gunungkidul"
+    },
+    {
+      "id": "bukit-bintang-patuk",
+      "name": "Bukit Bintang Patuk",
+      "category": "Santai",
+      "area": "Patuk, Gunungkidul",
+      "address": "Jl. Wonosari, Patuk, Gunungkidul, DI Yogyakarta",
+      "description": "Titik pandang klasik untuk melihat gemerlap lampu Kota Jogja dari ketinggian sambil jajan jagung bakar. Enak didatangi malam hari bersama teman.",
+      "priceMin": 0,
+      "priceMax": 20000,
+      "priceLabel": "Gratis–Rp20 ribu",
+      "budgetLevel": 1,
+      "hours": "Sore sampai malam",
+      "bestTime": "Malam hari saat cuaca cerah",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Pemandangan malam",
+        "Jajanan",
+        "Harga hemat"
+      ],
+      "image": "bukit-bintang-patuk.jpg",
+      "mapsQuery": "Bukit Bintang Patuk Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukit%20Bintang%20Patuk%20Yogyakarta"
+    },
+    {
+      "id": "tugu-yogyakarta",
+      "name": "Tugu Yogyakarta",
+      "category": "Santai",
+      "area": "Jetis, Kota Yogyakarta",
+      "address": "Perempatan Jl. Jenderal Sudirman dan Jl. Margo Utomo, Gowongan, Jetis, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Monumen ikonik di ujung utara Malioboro yang enak didatangi malam hari untuk foto dan nongkrong santai di plaza sekitarnya. Di sekelilingnya banyak kafe dan angkringan, jadi mudah lanjut jajan setelah foto.",
+      "priceMin": 0,
+      "priceMax": 10000,
+      "priceLabel": "Gratis, parkir perkiraan",
+      "budgetLevel": 1,
+      "hours": "24 jam, ruang publik terbuka",
+      "bestTime": "Malam hari setelah pukul 20.00 atau pagi saat matahari terbit",
+      "mood": [
+        "ramai",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Gratis",
+        "Spot foto",
+        "Tempat duduk",
+        "Kafe dan angkringan di sekitar"
+      ],
+      "image": "tugu-yogyakarta.jpg",
+      "mapsQuery": "Tugu Yogyakarta Jetis Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tugu%20Yogyakarta%20Jetis%20Yogyakarta"
+    },
+    {
+      "id": "kawasan-prawirotaman",
+      "name": "Kawasan Prawirotaman",
+      "category": "Santai",
+      "area": "Mergangsan, Kota Yogyakarta",
+      "address": "Jl. Prawirotaman, Brontokusuman, Mergangsan, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Koridor kafe dan penginapan yang hidup dari pagi sampai malam, cocok untuk nongkrong santai sambil jalan kaki dari satu tempat ke tempat lain. Pilihannya beragam, dari warung lokal yang hemat sampai kafe brunch yang estetik.",
+      "priceMin": 12000,
+      "priceMax": 50000,
+      "priceLabel": "Rp12-50 ribu perkiraan",
+      "budgetLevel": 2,
+      "hours": "Kafe di kawasan umumnya buka pagi sampai malam, cek tempat tujuan sebelum berangkat",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "ramai",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "santai",
+        "makan"
+      ],
+      "facilities": [
+        "Kafe",
+        "Warung lokal",
+        "Penginapan",
+        "Enak jalan kaki"
+      ],
+      "image": "kawasan-prawirotaman.jpg",
+      "mapsQuery": "Kawasan Prawirotaman Mergangsan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kawasan%20Prawirotaman%20Mergangsan%20Yogyakarta"
+    },
+    {
+      "id": "taman-pelangi-monjali",
+      "name": "Taman Pelangi Monjali",
+      "category": "Santai",
+      "area": "Ngaglik, Sleman",
+      "address": "Jl. Ring Road Utara, Jongkang, Sariharjo, Ngaglik, Sleman, DI Yogyakarta (area Monumen Jogja Kembali)",
+      "description": "Taman rekreasi malam di area Monjali dengan ratusan lampion warna-warni dan wahana permainan ringan. Suasananya ramai dan fotogenik, pas untuk jalan santai bareng teman di malam hari.",
+      "priceMin": 15000,
+      "priceMax": 35000,
+      "priceLabel": "Rp15-35 ribu perkiraan",
+      "budgetLevel": 2,
+      "hours": "Setiap hari sekitar 17.00-22.00 WIB, akhir pekan bisa lebih lama",
+      "bestTime": "Malam hari",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Taman lampion",
+        "Wahana permainan",
+        "Spot foto"
+      ],
+      "image": "taman-pelangi-monjali.jpg",
+      "mapsQuery": "Taman Pelangi Monjali Ngaglik Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Taman%20Pelangi%20Monjali%20Ngaglik%20Yogyakarta"
+    },
+    {
+      "id": "sindu-kusuma-edupark",
+      "name": "Sindu Kusuma Edupark",
+      "category": "Santai",
+      "area": "Mlati, Sleman",
+      "address": "Jl. Jambon, Kragilan, Sinduadi, Mlati, Sleman, DI Yogyakarta",
+      "description": "Taman rekreasi dengan wahana permainan, waterpark, dan bianglala Cakra Manggilingan untuk melihat kota dari ketinggian. Cocok untuk santai ramai-ramai, dengan pilihan tiket reguler sampai terusan.",
+      "priceMin": 30000,
+      "priceMax": 80000,
+      "priceLabel": "Rp30-80 ribu perkiraan",
+      "budgetLevel": 3,
+      "hours": "Umumnya 09.00-17.00 WIB dan pasar malam sampai 22.00 WIB, cek hari tutup sebelum berangkat",
+      "bestTime": "Sore hari atau akhir pekan",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Wahana permainan",
+        "Bianglala",
+        "Waterpark",
+        "Pasar malam"
+      ],
+      "image": "sindu-kusuma-edupark.jpg",
+      "mapsQuery": "Sindu Kusuma Edupark Mlati Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sindu%20Kusuma%20Edupark%20Mlati%20Yogyakarta"
+    },
+    {
+      "id": "hutan-pinus-pengger",
+      "name": "Hutan Pinus Pengger",
+      "category": "Santai",
+      "area": "Dlingo, Bantul",
+      "address": "Jl. Dlingo-Patuk, Sendangsari, Terong, Dlingo, Bantul, DI Yogyakarta",
+      "description": "Hutan pinus di perbukitan Dlingo dengan spot foto kayu dan udara sejuk untuk bersantai jauh dari keramaian kota. Datang sore hari supaya dapat transisi sunset dan lampu kota di kejauhan.",
+      "priceMin": 3000,
+      "priceMax": 15000,
+      "priceLabel": "Rp3-15 ribu perkiraan",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 08.00-21.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore hari menjelang sunset",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Hammock",
+        "Pemandangan kota",
+        "Harga hemat"
+      ],
+      "image": "hutan-pinus-pengger.jpg",
+      "mapsQuery": "Hutan Pinus Pengger Dlingo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Hutan%20Pinus%20Pengger%20Dlingo%20Yogyakarta"
+    },
+    {
+      "id": "couvee-seturan",
+      "name": "Couvee Seturan",
+      "category": "Kafe Belajar",
+      "area": "Seturan, Sleman",
+      "address": "Jl. Seturan Raya No.88, Caturtunggal, Depok, Sleman",
+      "description": "Kafe luas di kawasan mahasiswa Seturan dengan pilihan kopi susu dan nonkopi yang ramah untuk sesi nugas panjang. Area duduknya beragam sehingga enak untuk kerja sendiri maupun diskusi kelompok kecil.",
+      "priceMin": 15000,
+      "priceMax": 35000,
+      "priceLabel": "Rp15-35 ribu",
+      "budgetLevel": 2,
+      "hours": "08.00-00.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "AC",
+        "Area luas"
+      ],
+      "image": "couvee-seturan.jpg",
+      "mapsQuery": "Couvee Seturan Seturan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Couvee%20Seturan%20Seturan%20Yogyakarta"
+    },
+    {
+      "id": "awor-gallery-coffee",
+      "name": "Awor Gallery & Coffee",
+      "category": "Kafe Belajar",
+      "area": "Terban, Kota Yogyakarta",
+      "address": "Jl. C. Simanjuntak, Ruko YAP Square 11B, Terban, Gondokusuman, Kota Yogyakarta",
+      "description": "Kedai kopi mungil yang memadukan galeri foto dengan suasana homey dekat kawasan kampus UGM. Wi-Fi dan titik colokannya mendukung laptop, cocok untuk membaca dan menyelesaikan tugas dengan tenang.",
+      "priceMin": 20000,
+      "priceMax": 45000,
+      "priceLabel": "Rp20-45 ribu",
+      "budgetLevel": 2,
+      "hours": "07.00-22.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "AC",
+        "Galeri foto"
+      ],
+      "image": "awor-gallery-coffee.jpg",
+      "mapsQuery": "Awor Gallery & Coffee Terban Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Awor%20Gallery%20%26%20Coffee%20Terban%20Yogyakarta"
+    },
+    {
+      "id": "tekoff-coffee-and-tea",
+      "name": "Tekoff Coffee and Tea",
+      "category": "Kafe Belajar",
+      "area": "Terban, Kota Yogyakarta",
+      "address": "Jl. Sagan Timur GK 5 No.1053B, Terban, Gondokusuman, Kota Yogyakarta",
+      "description": "Kedai kopi dan teh dengan suasana lebih tenang untuk bekerja atau berbincang, dikenal dengan manual brew dan matcha. Tempatnya pas untuk fokus tanpa keramaian kafe besar.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25-50 ribu",
+      "budgetLevel": 2,
+      "hours": "08.00-20.00 WIB",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Manual brew",
+        "Matcha"
+      ],
+      "image": "tekoff-coffee-and-tea.jpg",
+      "mapsQuery": "Tekoff Coffee and Tea Terban Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tekoff%20Coffee%20and%20Tea%20Terban%20Yogyakarta"
+    },
+    {
+      "id": "space-roastery",
+      "name": "Space Roastery",
+      "category": "Kafe Belajar",
+      "area": "Sinduadi, Sleman",
+      "address": "Jl. Magelang KM 4,5 No.188, Kutu Tegal, Sinduadi, Mlati, Sleman",
+      "description": "Roastery besar dengan area kerja yang lapang dan pilihan biji kopi sangrai sendiri. Suasananya mendukung work from cafe dari pagi sampai tengah malam.",
+      "priceMin": 25000,
+      "priceMax": 55000,
+      "priceLabel": "Rp25-55 ribu",
+      "budgetLevel": 2,
+      "hours": "08.00-00.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai malam",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "AC",
+        "Roastery"
+      ],
+      "image": "space-roastery.jpg",
+      "mapsQuery": "Space Roastery Sinduadi Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Space%20Roastery%20Sinduadi%20Yogyakarta"
+    },
+    {
+      "id": "dongeng-kopi",
+      "name": "Dongeng Kopi",
+      "category": "Kafe Belajar",
+      "area": "Kalasan, Sleman",
+      "address": "Jl. Dalangan Kalimati, Tirtomartani, Kalasan, Sleman",
+      "description": "Kedai kopi sekaligus perpustakaan mini dan ruang komunitas literasi di timur Jogja. Pengunjung bisa memilih buku sambil ngopi, cocok untuk membaca, menulis, dan diskusi santai.",
+      "priceMin": 10000,
+      "priceMax": 30000,
+      "priceLabel": "Rp10-30 ribu",
+      "budgetLevel": 1,
+      "hours": "10.00-20.00 WIB, Jumat mulai 13.00, cek lagi sebelum berangkat",
+      "bestTime": "Siang sampai sore",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Buku bacaan",
+        "Wi-Fi",
+        "Area komunitas",
+        "Kopi tubruk"
+      ],
+      "image": "dongeng-kopi.jpg",
+      "mapsQuery": "Dongeng Kopi Kalasan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dongeng%20Kopi%20Kalasan%20Yogyakarta"
+    },
+    {
+      "id": "filosofi-kopi-jogja",
+      "name": "Filosofi Kopi Jogja",
+      "category": "Kafe Belajar",
+      "area": "Ngaglik, Sleman",
+      "address": "Jl. Pandhawa No.001/17, Tegalrejo, Sariharjo, Ngaglik, Sleman",
+      "description": "Kedai bernuansa Jawa klasik yang lapang di utara Jogja, enak untuk nugas santai sambil menikmati kopi susu gula aren atau manual brew. Areanya hijau dan tidak terasa sesak.",
+      "priceMin": 15000,
+      "priceMax": 40000,
+      "priceLabel": "Rp15-40 ribu",
+      "budgetLevel": 2,
+      "hours": "07.00-22.30 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "tenang",
+        "khas-jogja",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Area outdoor",
+        "Mushola"
+      ],
+      "image": "filosofi-kopi-jogja.jpg",
+      "mapsQuery": "Filosofi Kopi Jogja Ngaglik Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Filosofi%20Kopi%20Jogja%20Ngaglik%20Yogyakarta"
+    },
+    {
+      "id": "sellie-coffee",
+      "name": "Sellie Coffee",
+      "category": "Kafe Belajar",
+      "area": "Prawirotaman, Kota Yogyakarta",
+      "address": "Jl. Gerilya No.822, Prawirotaman 2, Brontokusuman, Mergangsan, Kota Yogyakarta",
+      "description": "Kafe sederhana di Prawirotaman yang dipenuhi karya seni lukis seniman lokal. Suasananya santai untuk membaca dan nugas sore sampai malam dengan kopi jahe atau kopi susu.",
+      "priceMin": 20000,
+      "priceMax": 45000,
+      "priceLabel": "Rp20-45 ribu",
+      "budgetLevel": 2,
+      "hours": "Selasa-Minggu 13.00-23.00 WIB, Senin tutup, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Karya seni lokal",
+        "Area santai"
+      ],
+      "image": "sellie-coffee.jpg",
+      "mapsQuery": "Sellie Coffee Prawirotaman Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sellie%20Coffee%20Prawirotaman%20Yogyakarta"
+    },
+    {
+      "id": "roaster-and-bear",
+      "name": "Roaster and Bear",
+      "category": "Kafe Belajar",
+      "area": "Jetis, Kota Yogyakarta",
+      "address": "Jl. P. Mangkubumi No.52, Gowongan, Jetis, Kota Yogyakarta",
+      "description": "Restoran dan kafe bergaya vintage di dekat Tugu Jogja dengan interior estetik dan menu western Asian fusion. Cocok untuk nugas yang sekalian makan enak atau meeting santai.",
+      "priceMin": 35000,
+      "priceMax": 80000,
+      "priceLabel": "Rp35-80 ribu",
+      "budgetLevel": 3,
+      "hours": "11.00-22.00 WIB",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "AC",
+        "Makanan berat",
+        "Area meeting santai"
+      ],
+      "image": "roaster-and-bear.jpg",
+      "mapsQuery": "Roaster and Bear Jetis Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Roaster%20and%20Bear%20Jetis%20Yogyakarta"
+    },
+    {
+      "id": "dummin-coffee-space",
+      "name": "Dummin Coffee & Space",
+      "category": "Kafe Belajar",
+      "area": "Klitren, Kota Yogyakarta",
+      "address": "Jl. Dr. Wahidin Sudirohusodo No.34, Klitren, Gondokusuman, Kota Yogyakarta",
+      "description": "Kafe tiga lantai di seberang UKDW yang buka 24 jam dan populer di kalangan mahasiswa serta pekerja malam. Wi-Fi cepat, colokan di banyak meja, dan mushola membuatnya kuat untuk lembur tugas.",
+      "priceMin": 10000,
+      "priceMax": 35000,
+      "priceLabel": "Rp10-35 ribu",
+      "budgetLevel": 1,
+      "hours": "24 jam",
+      "bestTime": "Malam sampai dini hari",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan di meja",
+        "Mushola",
+        "Buka 24 jam",
+        "Tiga lantai"
+      ],
+      "image": "dummin-coffee-space.jpg",
+      "mapsQuery": "Dummin Coffee & Space Klitren Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Dummin%20Coffee%20%26%20Space%20Klitren%20Yogyakarta"
+    },
+    {
+      "id": "28-coffee-seturan",
+      "name": "28 Coffee Seturan",
+      "category": "Kafe Belajar",
+      "area": "Seturan, Sleman",
+      "address": "Komplek Plaza Seturan Kav.10A, Jl. Pemancar Selatan, Caturtunggal, Depok, Sleman",
+      "description": "Kafe 24 jam di pusat kawasan mahasiswa Seturan dengan area indoor ber-AC dan outdoor. Wi-Fi stabil dan banyak stopkontak membuatnya jadi andalan nugas sampai larut.",
+      "priceMin": 15000,
+      "priceMax": 35000,
+      "priceLabel": "Rp15-35 ribu",
+      "budgetLevel": 1,
+      "hours": "24 jam",
+      "bestTime": "Malam sampai dini hari",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "AC",
+        "Buka 24 jam"
+      ],
+      "image": "28-coffee-seturan.jpg",
+      "mapsQuery": "28 Coffee Seturan Seturan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=28%20Coffee%20Seturan%20Seturan%20Yogyakarta"
+    },
+    {
+      "id": "legend-coffee",
+      "name": "Legend Coffee",
+      "category": "Kafe Belajar",
+      "area": "Kotabaru, Kota Yogyakarta",
+      "address": "Jl. Abu Bakar Ali No.24-26, Kotabaru, Gondokusuman, Kota Yogyakarta",
+      "description": "Kafe legendaris di bangunan heritage Kotabaru dengan area luas, Wi-Fi, colokan, dan hiburan permainan. Enak untuk nugas berkelompok yang ingin diselingi istirahat santai.",
+      "priceMin": 16000,
+      "priceMax": 50000,
+      "priceLabel": "Rp16-50 ribu",
+      "budgetLevel": 2,
+      "hours": "10.00-01.00 WIB, Sabtu sampai 02.00, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai dini hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Mushola",
+        "Area luas",
+        "Permainan"
+      ],
+      "image": "legend-coffee.jpg",
+      "mapsQuery": "Legend Coffee Kotabaru Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Legend%20Coffee%20Kotabaru%20Yogyakarta"
+    },
+    {
+      "id": "odds-coffee-company-demangan",
+      "name": "ODDS Coffee Company Demangan",
+      "category": "Kafe Belajar",
+      "area": "Demangan, Sleman",
+      "address": "Jl. Kenari No.03, Demangan Baru, Caturtunggal, Depok, Sleman",
+      "description": "Kafe empat lantai di Demangan yang ramai direkomendasikan di media sosial untuk work from cafe, buka 24 jam dengan rooftop dan tangga spiral ikonik. Wi-Fi stabil, banyak colokan, dan zona smoking serta non-smoking terpisah membuatnya kuat untuk nugas lama.",
+      "priceMin": 20000,
+      "priceMax": 50000,
+      "priceLabel": "Rp20-50 ribu",
+      "budgetLevel": 2,
+      "hours": "24 jam",
+      "bestTime": "Pagi untuk fokus, sore untuk rooftop",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Banyak colokan",
+        "AC",
+        "Rooftop",
+        "Mushola",
+        "Buka 24 jam"
+      ],
+      "image": "odds-coffee-company-demangan.jpg",
+      "mapsQuery": "ODDS Coffee Company Demangan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=ODDS%20Coffee%20Company%20Demangan%20Yogyakarta"
+    },
+    {
+      "id": "eplus-co-coffee-coworking",
+      "name": "Eplus.co Coffee & Coworking",
+      "category": "Kafe Belajar",
+      "area": "Wedomartani, Sleman",
+      "address": "Jl. Candi Gebang, Jetis, Wedomartani, Ngemplak, Sleman",
+      "description": "Kafe sekaligus coworking dekat UPN dan AMIKOM dengan ruang luas, stopkontak di banyak sudut, dan ruang meeting privat. Fasilitas print dan scan membuatnya praktis untuk mahasiswa.",
+      "priceMin": 20000,
+      "priceMax": 50000,
+      "priceLabel": "Rp20-50 ribu",
+      "budgetLevel": 2,
+      "hours": "09.00-00.00 WIB",
+      "bestTime": "Pagi sampai malam",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan di banyak titik",
+        "Ruang meeting",
+        "Print dan scan",
+        "Mushola"
+      ],
+      "image": "eplus-co-coffee-coworking.jpg",
+      "mapsQuery": "Eplus.co Coffee & Coworking Wedomartani Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Eplus.co%20Coffee%20%26%20Coworking%20Wedomartani%20Yogyakarta"
+    },
+    {
+      "id": "tanamera-coffee-yogyakarta",
+      "name": "Tanamera Coffee Yogyakarta",
+      "category": "Kafe Belajar",
+      "area": "Tugu, Kota Yogyakarta",
+      "address": "Jl. Jend. Sudirman No.3, Cokrodiningratan, Jetis, Kota Yogyakarta",
+      "description": "Kafe specialty coffee merah hitam dekat Tugu Jogja dengan interior modern yang nyaman untuk pertemuan dan nugas santai. Cold White dan kopi single origin Indonesia jadi andalan, ditemani menu brunch dan makanan berat.",
+      "priceMin": 30000,
+      "priceMax": 80000,
+      "priceLabel": "Rp30-80 ribu",
+      "budgetLevel": 3,
+      "hours": "08.00-22.00",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "AC",
+        "Specialty coffee",
+        "Menu brunch"
+      ],
+      "image": "tanamera-coffee-yogyakarta.jpg",
+      "mapsQuery": "Tanamera Coffee Yogyakarta Tugu",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tanamera%20Coffee%20Yogyakarta%20Tugu"
+    },
+    {
+      "id": "bumi-seduh-coffee-eatery",
+      "name": "Bumi Seduh Coffee & Eatery",
+      "category": "Kafe Belajar",
+      "area": "Banguntapan, Bantul",
+      "address": "Jl. Patih Singoranu, Kragilan, Tamanan, Banguntapan, Bantul",
+      "description": "Kafe tropikal bohemian dekat UAD dan UTY dengan joglo, gazebo, area indoor ber-AC, dan meeting room. Harga mahasiswa dan banyak colokan di area gazebo membuatnya enak untuk kerja kelompok.",
+      "priceMin": 5000,
+      "priceMax": 25000,
+      "priceLabel": "Rp5-25 ribu",
+      "budgetLevel": 1,
+      "hours": "09.00-01.00 WIB",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Meeting room",
+        "Mushola",
+        "Harga mahasiswa"
+      ],
+      "image": "bumi-seduh-coffee-eatery.jpg",
+      "mapsQuery": "Bumi Seduh Coffee & Eatery Banguntapan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bumi%20Seduh%20Coffee%20%26%20Eatery%20Banguntapan%20Yogyakarta"
+    },
+    {
+      "id": "epic-coffee-epilog-furniture",
+      "name": "Epic Coffee & Epilog Furniture",
+      "category": "Kafe Belajar",
+      "area": "Palagan, Sleman",
+      "address": "Jl. Palagan Tentara Pelajar No.29, Sariharjo, Ngaglik, Sleman",
+      "description": "Coffee shop lapang di dalam gudang furnitur industrial Palagan dengan langit-langit tinggi dan spot foto estetik. Wi-Fi dan stop kontak tersedia untuk work from cafe yang nyaman.",
+      "priceMin": 25000,
+      "priceMax": 60000,
+      "priceLabel": "Rp25-60 ribu",
+      "budgetLevel": 3,
+      "hours": "08.00-23.00 WIB",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Parkir luas",
+        "Mushola",
+        "Area indoor dan outdoor"
+      ],
+      "image": "epic-coffee-epilog-furniture.jpg",
+      "mapsQuery": "Epic Coffee & Epilog Furniture Palagan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Epic%20Coffee%20%26%20Epilog%20Furniture%20Palagan%20Yogyakarta"
+    },
+    {
+      "id": "lestari-corner-coffee",
+      "name": "Lestari Corner Coffee",
+      "category": "Kafe Belajar",
+      "area": "Maguwoharjo, Sleman",
+      "address": "Jl. Nangka IV, Krodan, Maguwoharjo, Depok, Sleman",
+      "description": "Kafe taman 24 jam di Maguwoharjo dengan menu makanan Indonesia terjangkau dan area indoor ber-AC serta paviliun semi outdoor. Wi-Fi dan colokan mendukung nugas kapan saja, termasuk dini hari.",
+      "priceMin": 13000,
+      "priceMax": 35000,
+      "priceLabel": "Rp13-35 ribu",
+      "budgetLevel": 1,
+      "hours": "24 jam, cek lagi sebelum berangkat",
+      "bestTime": "Malam sampai dini hari",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "nugas"
+      ],
+      "facilities": [
+        "Wi-Fi",
+        "Colokan",
+        "Mushola",
+        "Buka 24 jam",
+        "Makanan berat"
+      ],
+      "image": "lestari-corner-coffee.jpg",
+      "mapsQuery": "Lestari Corner Coffee Maguwoharjo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Lestari%20Corner%20Coffee%20Maguwoharjo%20Yogyakarta"
+    },
+    {
+      "id": "kopi-klotok-pakem",
+      "name": "Kopi Klotok Pakem",
+      "category": "Kuliner",
+      "area": "Pakem, Sleman",
+      "address": "Jl. Kaliurang Km 16, Pakembinangun, Pakem, Sleman, DI Yogyakarta",
+      "description": "Warung makan bernuansa pedesaan di tepi sawah dengan menu rumahan seperti lodeh, telur krispi, dan pisang goreng. Kopi klotoknya diseduh tradisional dan suasananya ramai terutama pagi hari.",
+      "priceMin": 15000,
+      "priceMax": 35000,
+      "priceLabel": "Rp15–35 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 07.00-22.00 WIB",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Masakan rumahan",
+        "Area sawah",
+        "Parkir"
+      ],
+      "image": "kopi-klotok-pakem.jpg",
+      "mapsQuery": "Kopi Klotok Pakem Pakem Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kopi%20Klotok%20Pakem%20Pakem%20Yogyakarta"
+    },
+    {
+      "id": "the-house-of-raminten",
+      "name": "The House of Raminten",
+      "category": "Kuliner",
+      "area": "Kotabaru, Kota Yogyakarta",
+      "address": "Jl. Faridan M Noto No.7, Kotabaru, Gondokusuman, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Restoran berkonsep Jawa klasik dengan menu tradisional beragam dari sego kucing sampai gudeg dan wedang rempah. Suasananya unik dan ramai sampai tengah malam.",
+      "priceMin": 25000,
+      "priceMax": 50000,
+      "priceLabel": "Rp25–50 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari 09.00-24.00 WIB",
+      "bestTime": "Malam hari",
+      "mood": [
+        "ramai",
+        "khas-jogja",
+        "estetik"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Nuansa Jawa",
+        "Area outdoor",
+        "Reservasi"
+      ],
+      "image": "the-house-of-raminten.jpg",
+      "mapsQuery": "The House of Raminten Kotabaru Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=The%20House%20of%20Raminten%20Kotabaru%20Yogyakarta"
+    },
+    {
+      "id": "gudeg-sagan",
+      "name": "Gudeg Sagan",
+      "category": "Kuliner",
+      "area": "Samirono, Sleman",
+      "address": "Jl. Prof. Dr. Ir. Herman Johannes No.53, Samirono, Caturtunggal, Depok, Sleman, DI Yogyakarta",
+      "description": "Warung gudeg basah legendaris dekat kawasan kampus dengan kuah santan gurih dan krecek. Harganya ramah kantong mahasiswa dan buka sampai malam.",
+      "priceMin": 11000,
+      "priceMax": 30000,
+      "priceLabel": "Rp11–30 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 08.00-23.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Gudeg basah",
+        "Harga hemat",
+        "Pesan antar"
+      ],
+      "image": "gudeg-sagan.jpg",
+      "mapsQuery": "Gudeg Sagan Samirono Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gudeg%20Sagan%20Samirono%20Yogyakarta"
+    },
+    {
+      "id": "ayam-goreng-suharti",
+      "name": "Ayam Goreng Suharti",
+      "category": "Kuliner",
+      "area": "Janti, Sleman",
+      "address": "Jl. Laksda Adisucipto No.208, Janti, Caturtunggal, Depok, Sleman, DI Yogyakarta",
+      "description": "Rumah makan legendaris dengan ayam goreng kampung kremes yang renyah dan gurih. Pilihan separo atau utuh cocok untuk makan berdua sampai rombongan.",
+      "priceMin": 30000,
+      "priceMax": 75000,
+      "priceLabel": "Rp30–75 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari 08.00-21.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang hari",
+      "mood": [
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Ayam kampung",
+        "Ruang makan luas",
+        "Parkir"
+      ],
+      "image": "ayam-goreng-suharti.jpg",
+      "mapsQuery": "Ayam Goreng Suharti Janti Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Ayam%20Goreng%20Suharti%20Janti%20Yogyakarta"
+    },
+    {
+      "id": "sate-ratu",
+      "name": "Sate Ratu",
+      "category": "Kuliner",
+      "area": "Condongcatur, Sleman",
+      "address": "Jl. Sidomukti, Tiyosan, Condongcatur, Depok, Sleman, DI Yogyakarta",
+      "description": "Sate ayam berbumbu merah manis pedas gurih tanpa saus kacang, disajikan dengan kuah kaldu. Warungnya populer di kalangan wisatawan dan tutup hari Minggu.",
+      "priceMin": 30000,
+      "priceMax": 45000,
+      "priceLabel": "Rp30–45 ribu",
+      "budgetLevel": 2,
+      "hours": "Senin sampai Sabtu 11.00-21.00 WIB, Minggu tutup",
+      "bestTime": "Siang sampai sore",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Sate ayam merah",
+        "Kuah kaldu",
+        "Harga jelas"
+      ],
+      "image": "sate-ratu.jpg",
+      "mapsQuery": "Sate Ratu Condongcatur Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sate%20Ratu%20Condongcatur%20Yogyakarta"
+    },
+    {
+      "id": "mangut-lele-mbah-marto",
+      "name": "Mangut Lele Mbah Marto",
+      "category": "Kuliner",
+      "area": "Sewon, Bantul",
+      "address": "Jl. Sewon Indah RT 04, Ngireng-ireng, Panggungharjo, Sewon, Bantul, DI Yogyakarta",
+      "description": "Warung legendaris dengan mangut lele asap berkuah santan pedas dan dapur tradisional terbuka. Pengunjung bisa melihat proses memasak dan mengambil lauk sendiri.",
+      "priceMin": 10000,
+      "priceMax": 30000,
+      "priceLabel": "Rp10–30 ribu",
+      "budgetLevel": 1,
+      "hours": "Sekitar 10.00-20.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang hari",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Dapur tradisional",
+        "Lauk beragam",
+        "Harga hemat"
+      ],
+      "image": "mangut-lele-mbah-marto.jpg",
+      "mapsQuery": "Mangut Lele Mbah Marto Sewon Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mangut%20Lele%20Mbah%20Marto%20Sewon%20Yogyakarta"
+    },
+    {
+      "id": "oseng-mercon-bu-narti",
+      "name": "Oseng Mercon Bu Narti",
+      "category": "Kuliner",
+      "area": "Ngampilan, Kota Yogyakarta",
+      "address": "Jl. KH Ahmad Dahlan No.107, Notoprajan, Ngampilan, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Pelopor oseng mercon super pedas dari kikil dan tetelan sapi dengan cabai rawit melimpah. Cocok untuk pencinta pedas yang makan malam di pusat kota.",
+      "priceMin": 25000,
+      "priceMax": 40000,
+      "priceLabel": "Rp25–40 ribu",
+      "budgetLevel": 2,
+      "hours": "Sekitar 16.00-23.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Malam hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Super pedas",
+        "Kuliner malam",
+        "Pusat kota"
+      ],
+      "image": "oseng-mercon-bu-narti.jpg",
+      "mapsQuery": "Oseng Mercon Bu Narti Ngampilan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Oseng%20Mercon%20Bu%20Narti%20Ngampilan%20Yogyakarta"
+    },
+    {
+      "id": "soto-kadipiro",
+      "name": "Soto Kadipiro",
+      "category": "Kuliner",
+      "area": "Kadipiro, Bantul",
+      "address": "Jl. Wates No.33, Ngestiharjo, Kasihan, Bantul, DI Yogyakarta",
+      "description": "Warung soto ayam kampung legendaris dengan kuah bening gurih dan lenthok. Pilihan sarapan klasik di jalur barat Yogyakarta.",
+      "priceMin": 15000,
+      "priceMax": 30000,
+      "priceLabel": "Rp15–30 ribu",
+      "budgetLevel": 1,
+      "hours": "Sekitar 07.30-14.30 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Soto ayam kampung",
+        "Sarapan",
+        "Harga hemat"
+      ],
+      "image": "soto-kadipiro.jpg",
+      "mapsQuery": "Soto Kadipiro Kadipiro Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Soto%20Kadipiro%20Kadipiro%20Yogyakarta"
+    },
+    {
+      "id": "bakmi-pak-pele",
+      "name": "Bakmi Pak Pele",
+      "category": "Kuliner",
+      "area": "Alun-Alun Utara, Kota Yogyakarta",
+      "address": "Jl. Pojok Tenggara Alun-Alun Utara, Panembahan, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Warung bakmi Jawa legendaris sejak 1983 yang memasak dengan arang sehingga aromanya smoky. Antreannya panjang, terutama malam hari di kawasan Kraton.",
+      "priceMin": 20000,
+      "priceMax": 35000,
+      "priceLabel": "Rp20–35 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 17.00-23.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Malam hari",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Dimasak arang",
+        "Bakmi godog",
+        "Kuliner malam"
+      ],
+      "image": "bakmi-pak-pele.jpg",
+      "mapsQuery": "Bakmi Pak Pele Alun-Alun Utara Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bakmi%20Pak%20Pele%20Alun-Alun%20Utara%20Yogyakarta"
+    },
+    {
+      "id": "brongkos-handayani",
+      "name": "Brongkos Handayani",
+      "category": "Kuliner",
+      "area": "Patehan, Kota Yogyakarta",
+      "address": "Jl. Gading No.2, Patehan, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Warung brongkos khas Jogja berkuah santan kental dengan kacang tolo, daging, koyor, atau telur. Lokasinya dekat Alun-Alun Kidul dan ramai saat sarapan.",
+      "priceMin": 15000,
+      "priceMax": 40000,
+      "priceLabel": "Rp15–40 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 08.00-16.00 WIB",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "khas-jogja",
+        "ramai"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Brongkos komplit",
+        "Dekat Alun-Alun Kidul",
+        "Sarapan"
+      ],
+      "image": "brongkos-handayani.jpg",
+      "mapsQuery": "Brongkos Handayani Patehan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Brongkos%20Handayani%20Patehan%20Yogyakarta"
+    },
+    {
+      "id": "warung-bu-ageng",
+      "name": "Warung Bu Ageng",
+      "category": "Kuliner",
+      "area": "Mantrijeron, Kota Yogyakarta",
+      "address": "Jl. Tirtodipuran No.13, Mantrijeron, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Warung masakan rumahan Jawa dengan nasi campur paru ketumbar dan bubur duren mlekoh yang terkenal. Suasananya adem dan nyaman untuk makan santai.",
+      "priceMin": 25000,
+      "priceMax": 70000,
+      "priceLabel": "Rp25–70 ribu",
+      "budgetLevel": 2,
+      "hours": "Selasa sampai Minggu 11.00-23.00 WIB, Senin tutup",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "tenang",
+        "khas-jogja",
+        "estetik"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Masakan rumahan",
+        "Area outdoor",
+        "Reservasi"
+      ],
+      "image": "warung-bu-ageng.jpg",
+      "mapsQuery": "Warung Bu Ageng Mantrijeron Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Warung%20Bu%20Ageng%20Mantrijeron%20Yogyakarta"
+    },
+    {
+      "id": "jejamuran",
+      "name": "Jejamuran",
+      "category": "Kuliner",
+      "area": "Pandowoharjo, Sleman",
+      "address": "Jl. Pandowoharjo, Niron, Pandowoharjo, Sleman, DI Yogyakarta",
+      "description": "Restoran serba jamur dengan sate jamur, tongseng jamur, dan aneka olahan jamur goreng. Tempatnya luas dan ramah keluarga serta rombongan.",
+      "priceMin": 20000,
+      "priceMax": 50000,
+      "priceLabel": "Rp20–50 ribu",
+      "budgetLevel": 2,
+      "hours": "Senin sampai Jumat 10.00-20.00, Sabtu Minggu 09.00-21.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang hari",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Menu serba jamur",
+        "Area luas",
+        "Ramah keluarga"
+      ],
+      "image": "jejamuran.jpg",
+      "mapsQuery": "Jejamuran Pandowoharjo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jejamuran%20Pandowoharjo%20Yogyakarta"
+    },
+    {
+      "id": "abhayagiri-restaurant",
+      "name": "Abhayagiri Restaurant",
+      "category": "Kuliner",
+      "area": "Prambanan, Sleman",
+      "address": "Sumberwatu Heritage Resort, Sumberwatu, Sambirejo, Prambanan, Sleman, DI Yogyakarta",
+      "description": "Restoran di atas bukit dengan pemandangan Prambanan dan Gunung Merapi, cocok untuk makan sore menjelang senja. Menunya campuran Nusantara dan Barat dengan harga premium.",
+      "priceMin": 75000,
+      "priceMax": 200000,
+      "priceLabel": "Rp75–200 ribu",
+      "budgetLevel": 3,
+      "hours": "Sekitar 11.00-21.30 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang senja",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Pemandangan bukit",
+        "Reservasi",
+        "Cocok rombongan"
+      ],
+      "image": "abhayagiri-restaurant.jpg",
+      "mapsQuery": "Abhayagiri Restaurant Prambanan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Abhayagiri%20Restaurant%20Prambanan%20Yogyakarta"
+    },
+    {
+      "id": "sekar-kedhaton",
+      "name": "Sekar Kedhaton",
+      "category": "Kuliner",
+      "area": "Kotagede, Kota Yogyakarta",
+      "address": "Jl. Tegal Gendu No.28, Prenggan, Kotagede, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Restoran heritage di bangunan bersejarah Kotagede dengan dekorasi etnik Jawa yang megah. Menunya perpaduan Jawa, Asia, dan Barat termasuk rijsttafel.",
+      "priceMin": 50000,
+      "priceMax": 175000,
+      "priceLabel": "Rp50–175 ribu",
+      "budgetLevel": 3,
+      "hours": "Setiap hari 11.00-21.00 WIB",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "estetik",
+        "khas-jogja",
+        "tenang"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Bangunan heritage",
+        "Rijsttafel",
+        "Ballroom"
+      ],
+      "image": "sekar-kedhaton.jpg",
+      "mapsQuery": "Sekar Kedhaton Kotagede Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Sekar%20Kedhaton%20Kotagede%20Yogyakarta"
+    },
+    {
+      "id": "bale-raos",
+      "name": "Bale Raos",
+      "category": "Kuliner",
+      "area": "Kraton, Kota Yogyakarta",
+      "address": "Jl. Magangan Kulon No.1, Panembahan, Kraton, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Restoran di lingkungan Keraton yang menyajikan hidangan kegemaran para Sultan Yogyakarta. Suasananya klasik dan tenang untuk makan sambil belajar sejarah kuliner.",
+      "priceMin": 50000,
+      "priceMax": 150000,
+      "priceLabel": "Rp50–150 ribu",
+      "budgetLevel": 3,
+      "hours": "Setiap hari 10.00-22.00 WIB",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "tenang",
+        "khas-jogja",
+        "estetik"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Hidangan keraton",
+        "Nuansa klasik",
+        "Reservasi"
+      ],
+      "image": "bale-raos.jpg",
+      "mapsQuery": "Bale Raos Kraton Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bale%20Raos%20Kraton%20Yogyakarta"
+    },
+    {
+      "id": "pondok-bakaran-giwangan",
+      "name": "Pondok Bakaran Giwangan",
+      "category": "Kuliner",
+      "area": "Giwangan, Kota Yogyakarta",
+      "address": "Jl. Imogiri Timur No.139C, Giwangan, Umbulharjo, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Restoran ikan bakar dan hotplate seafood yang ramai untuk makan keluarga dan rombongan. Ikan bakarnya segar dengan pilihan gurame, cumi, dan kerang.",
+      "priceMin": 25000,
+      "priceMax": 60000,
+      "priceLabel": "Rp25–60 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari 10.00-21.30 WIB",
+      "bestTime": "Siang sampai malam",
+      "mood": [
+        "ramai"
+      ],
+      "needs": [
+        "makan",
+        "santai"
+      ],
+      "facilities": [
+        "Ikan bakar",
+        "Hotplate seafood",
+        "Cocok rombongan"
+      ],
+      "image": "pondok-bakaran-giwangan.jpg",
+      "mapsQuery": "Pondok Bakaran Giwangan Giwangan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pondok%20Bakaran%20Giwangan%20Giwangan%20Yogyakarta"
+    },
+    {
+      "id": "mie-ayam-bu-tumini",
+      "name": "Mie Ayam Bu Tumini",
+      "category": "Kuliner",
+      "area": "Giwangan, Kota Yogyakarta",
+      "address": "Jl. Imogiri Timur No.187, Giwangan, Umbulharjo, Kota Yogyakarta, DI Yogyakarta",
+      "description": "Warung mie ayam legendaris dekat Terminal Giwangan dengan kuah cokelat kental manis gurih. Porsi jumbo dan ceker jadi favorit, sering habis sebelum sore.",
+      "priceMin": 10000,
+      "priceMax": 25000,
+      "priceLabel": "Rp10–25 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 10.00-17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "makan"
+      ],
+      "facilities": [
+        "Kuah kental",
+        "Porsi jumbo",
+        "Harga hemat"
+      ],
+      "image": "mie-ayam-bu-tumini.jpg",
+      "mapsQuery": "Mie Ayam Bu Tumini Giwangan Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Mie%20Ayam%20Bu%20Tumini%20Giwangan%20Yogyakarta"
+    },
+    {
+      "id": "candi-borobudur",
+      "name": "Candi Borobudur",
+      "category": "Wisata",
+      "area": "Borobudur, Magelang",
+      "address": "Jl. Badrawati, Borobudur, Magelang, Jawa Tengah",
+      "description": "Candi Buddha terbesar di dunia di Magelang, sekitar satu jam dari Jogja, dengan stupa dan relief yang megah. Tiket pelataran dan naik candi berbeda, kuota naik terbatas jadi pesan lebih dulu.",
+      "priceMin": 50000,
+      "priceMax": 150000,
+      "priceLabel": "Rp50-150 ribu",
+      "budgetLevel": 3,
+      "hours": "Pelataran sekitar 06.30-16.30 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Museum",
+        "Pemandu naik candi"
+      ],
+      "image": "candi-borobudur.jpg",
+      "mapsQuery": "Candi Borobudur Magelang",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Candi%20Borobudur%20Magelang"
+    },
+    {
+      "id": "keraton-ratu-boko",
+      "name": "Keraton Ratu Boko",
+      "category": "Wisata",
+      "area": "Prambanan, Sleman",
+      "address": "Jl. Raya Piyungan-Prambanan, Bokoharjo, Prambanan, Sleman",
+      "description": "Situs istana kuno di perbukitan dekat Prambanan dengan gerbang batu ikonik dan pemandangan luas. Sore hari suasananya tenang dan bagus untuk foto senja.",
+      "priceMin": 40000,
+      "priceMax": 60000,
+      "priceLabel": "Rp40-60 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari sekitar 07.00-17.00 WIB",
+      "bestTime": "Sore menjelang senja",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Area hijau",
+        "Parkir"
+      ],
+      "image": "keraton-ratu-boko.jpg",
+      "mapsQuery": "Keraton Ratu Boko Prambanan Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Keraton%20Ratu%20Boko%20Prambanan%20Sleman"
+    },
+    {
+      "id": "tebing-breksi",
+      "name": "Tebing Breksi",
+      "category": "Wisata",
+      "area": "Prambanan, Sleman",
+      "address": "Gunung Sari, Sambirejo, Prambanan, Sleman",
+      "description": "Bekas tambang batu kapur yang berubah jadi tebing ukir dan amfiteater terbuka. Dari atas terlihat kota dan Gunung Merapi bila cuaca cerah.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10-15 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 08.00-23.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Amfiteater",
+        "Kuliner"
+      ],
+      "image": "tebing-breksi.jpg",
+      "mapsQuery": "Tebing Breksi Prambanan Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Tebing%20Breksi%20Prambanan%20Sleman"
+    },
+    {
+      "id": "pantai-parangtritis",
+      "name": "Pantai Parangtritis",
+      "category": "Wisata",
+      "area": "Kretek, Bantul",
+      "address": "Parangtritis, Kretek, Bantul",
+      "description": "Pantai pasir hitam ikonik di selatan Jogja dengan ombak besar Samudra Hindia dan gumuk pasir di dekatnya. Paling enak datang sore untuk senja, pengunjung dilarang berenang.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10-15 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan terbuka sepanjang hari, layanan sekitar 08.00-16.00 WIB",
+      "bestTime": "Sore menjelang senja",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Andong dan ATV berbayar",
+        "Kuliner"
+      ],
+      "image": "pantai-parangtritis.jpg",
+      "mapsQuery": "Pantai Parangtritis Kretek Bantul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai%20Parangtritis%20Kretek%20Bantul"
+    },
+    {
+      "id": "pantai-indrayanti",
+      "name": "Pantai Indrayanti",
+      "category": "Wisata",
+      "area": "Tepus, Gunungkidul",
+      "address": "Tepus, Gunungkidul, DI Yogyakarta",
+      "description": "Pantai pasir putih dengan gazebo dan warung seafood di deretan pantai Gunungkidul. Airnya lebih tenang untuk main di tepi pantai saat kondisi aman.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10-15 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan terbuka sepanjang hari, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai",
+        "makan"
+      ],
+      "facilities": [
+        "Gazebo",
+        "Warung seafood",
+        "Spot foto"
+      ],
+      "image": "pantai-indrayanti.jpg",
+      "mapsQuery": "Pantai Indrayanti Tepus Gunungkidul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai%20Indrayanti%20Tepus%20Gunungkidul"
+    },
+    {
+      "id": "goa-pindul",
+      "name": "Goa Pindul",
+      "category": "Wisata",
+      "area": "Karangmojo, Gunungkidul",
+      "address": "Bejiharjo, Karangmojo, Gunungkidul",
+      "description": "Wisata cave tubing menyusuri sungai bawah tanah dengan ban pelampung dan pemandu. Seru untuk rombongan, siapkan pakaian ganti dan datang pagi.",
+      "priceMin": 40000,
+      "priceMax": 100000,
+      "priceLabel": "Rp40-100 ribu",
+      "budgetLevel": 2,
+      "hours": "Sekitar 07.00-17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Cave tubing",
+        "Pemandu",
+        "Pelampung"
+      ],
+      "image": "goa-pindul.jpg",
+      "mapsQuery": "Goa Pindul Karangmojo Gunungkidul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goa%20Pindul%20Karangmojo%20Gunungkidul"
+    },
+    {
+      "id": "kalibiru",
+      "name": "Kalibiru",
+      "category": "Wisata",
+      "area": "Kokap, Kulon Progo",
+      "address": "Hargowilis, Kokap, Kulon Progo",
+      "description": "Wisata perbukitan Menoreh dengan gardu pandang menghadap Waduk Sermo. Spot foto di ketinggian jadi daya tarik utamanya, sebagian spot berbayar terpisah.",
+      "priceMin": 10000,
+      "priceMax": 35000,
+      "priceLabel": "Rp10-35 ribu",
+      "budgetLevel": 1,
+      "hours": "Sekitar 06.30-17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Gardu pandang",
+        "Spot foto",
+        "Parkir"
+      ],
+      "image": "kalibiru.jpg",
+      "mapsQuery": "Kalibiru Kokap Kulon Progo",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kalibiru%20Kokap%20Kulon%20Progo"
+    },
+    {
+      "id": "kebun-buah-mangunan",
+      "name": "Kebun Buah Mangunan",
+      "category": "Wisata",
+      "area": "Dlingo, Bantul",
+      "address": "Mangunan, Dlingo, Bantul",
+      "description": "Kebun buah di ketinggian dengan gardu pandang menghadap lembah dan Sungai Oyo. Pagi hari sering ada kabut tipis yang membuat pemandangannya terasa di atas awan.",
+      "priceMin": 7000,
+      "priceMax": 8000,
+      "priceLabel": "Rp7-8 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 05.00-17.30 WIB",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Gardu pandang",
+        "Spot foto",
+        "Parkir"
+      ],
+      "image": "kebun-buah-mangunan.jpg",
+      "mapsQuery": "Kebun Buah Mangunan Dlingo Bantul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kebun%20Buah%20Mangunan%20Dlingo%20Bantul"
+    },
+    {
+      "id": "jurang-tembelan",
+      "name": "Jurang Tembelan",
+      "category": "Wisata",
+      "area": "Dlingo, Bantul",
+      "address": "Kanigoro, Mangunan, Dlingo, Bantul",
+      "description": "Spot gardu pandang berbentuk perahu di tepi jurang kawasan Mangunan. Datang sebelum matahari terbit untuk kabut pagi dan pemandangan lembah hijau.",
+      "priceMin": 0,
+      "priceMax": 5000,
+      "priceLabel": "Gratis-Rp5 ribu",
+      "budgetLevel": 1,
+      "hours": "Sekitar 05.00-18.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sebelum matahari terbit",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Gardu pandang",
+        "Parkir"
+      ],
+      "image": "jurang-tembelan.jpg",
+      "mapsQuery": "Jurang Tembelan Kanigoro Mangunan Bantul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Jurang%20Tembelan%20Kanigoro%20Mangunan%20Bantul"
+    },
+    {
+      "id": "museum-affandi",
+      "name": "Museum Affandi",
+      "category": "Wisata",
+      "area": "Depok, Sleman",
+      "address": "Jl. Laksda Adisucipto No.167, Depok, Sleman",
+      "description": "Museum seni di tepi Kali Gajahwong yang menyimpan ratusan lukisan maestro Affandi. Bangunannya unik dan suasananya teduh untuk pencinta seni.",
+      "priceMin": 50000,
+      "priceMax": 50000,
+      "priceLabel": "Rp50 ribu",
+      "budgetLevel": 2,
+      "hours": "Senin-Sabtu sekitar 09.00-16.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Siang hari",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Galeri lukisan",
+        "Suvenir",
+        "Minuman termasuk tiket"
+      ],
+      "image": "museum-affandi.jpg",
+      "mapsQuery": "Museum Affandi Depok Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20Affandi%20Depok%20Sleman"
+    },
+    {
+      "id": "museum-ullen-sentalu",
+      "name": "Museum Ullen Sentalu",
+      "category": "Wisata",
+      "area": "Kaliurang, Sleman",
+      "address": "Jl. Boyong Km 25, Kaliurang, Sleman",
+      "description": "Museum budaya Jawa di kaki Merapi yang dikunjungi dengan tur berpemandu. Koleksinya bercerita tentang keluarga kerajaan Mataram dalam suasana sejuk dan tenang.",
+      "priceMin": 50000,
+      "priceMax": 100000,
+      "priceLabel": "Rp50-100 ribu",
+      "budgetLevel": 2,
+      "hours": "Selasa-Minggu sekitar 08.30-16.30 WIB, Senin tutup",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Tur berpemandu",
+        "Spot foto terbatas",
+        "Kafe"
+      ],
+      "image": "museum-ullen-sentalu.jpg",
+      "mapsQuery": "Museum Ullen Sentalu Kaliurang Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20Ullen%20Sentalu%20Kaliurang%20Sleman"
+    },
+    {
+      "id": "museum-gunung-merapi",
+      "name": "Museum Gunung Merapi",
+      "category": "Wisata",
+      "area": "Kaliurang, Sleman",
+      "address": "Jl. Kaliurang Km 22, Banteng, Hargobinangun, Pakem, Sleman",
+      "description": "Museum Gunungapi Merapi di lereng selatan Merapi dengan bangunan ikonik menyerupai kerucut gunung. Di dalamnya ada koleksi erupsi, simulasi gempa, replika awan panas, dan film dokumenter, cocok untuk wisata edukasi yang sejuk.",
+      "priceMin": 5000,
+      "priceMax": 10000,
+      "priceLabel": "Rp5-10 ribu",
+      "budgetLevel": 1,
+      "hours": "Selasa-Kamis dan Sabtu-Minggu 08.00-15.30, Jumat 08.00-14.30 WIB, Senin libur",
+      "bestTime": "Pagi sampai siang",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Simulasi gempa",
+        "Ruang audio visual",
+        "Parkir luas"
+      ],
+      "image": "museum-gunung-merapi.jpg",
+      "mapsQuery": "Museum Gunungapi Merapi Kaliurang Pakem Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Museum%20Gunungapi%20Merapi%20Kaliurang%20Pakem%20Sleman"
+    },
+    {
+      "id": "goa-jomblang",
+      "name": "Goa Jomblang",
+      "category": "Wisata",
+      "area": "Semanu, Gunungkidul",
+      "address": "Jetis Wetan, Pacarejo, Semanu, Gunungkidul",
+      "description": "Gua vertikal dengan fenomena cahaya surga yang masuk ke dasar gua menjelang tengah hari. Turun memakai tali dan peralatan keselamatan, kuota harian terbatas dan wajib reservasi.",
+      "priceMin": 450000,
+      "priceMax": 500000,
+      "priceLabel": "Rp450-500 ribu",
+      "budgetLevel": 3,
+      "hours": "Sekitar 09.00-14.00 WIB dengan reservasi, cek lagi sebelum berangkat",
+      "bestTime": "Sekitar 10.00-12.00 WIB",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Pemandu",
+        "Peralatan keselamatan",
+        "Reservasi wajib"
+      ],
+      "image": "goa-jomblang.jpg",
+      "mapsQuery": "Goa Jomblang Pacarejo Semanu Gunungkidul",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Goa%20Jomblang%20Pacarejo%20Semanu%20Gunungkidul"
+    },
+    {
+      "id": "jogjabay-by-waterboom-jogja",
+      "name": "JogjaBay by Waterboom Jogja",
+      "category": "Wisata",
+      "area": "Depok, Sleman",
+      "address": "Jl. Jenengan Raya, Maguwoharjo, Depok, Sleman",
+      "description": "Waterpark besar di utara Stadion Maguwoharjo yang direvitalisasi dengan konsep Colorful Adventure pada 2026. Cocok untuk main air bareng teman atau keluarga.",
+      "priceMin": 58000,
+      "priceMax": 135000,
+      "priceLabel": "Rp58-135 ribu perkiraan",
+      "budgetLevel": 3,
+      "hours": "Sekitar 09.00-18.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Wahana air",
+        "Kolam anak",
+        "Loker"
+      ],
+      "image": "jogjabay-by-waterboom-jogja.jpg",
+      "mapsQuery": "JogjaBay by Waterboom Jogja Maguwoharjo Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=JogjaBay%20by%20Waterboom%20Jogja%20Maguwoharjo%20Sleman"
+    },
+    {
+      "id": "candi-ijo",
+      "name": "Candi Ijo",
+      "category": "Wisata",
+      "area": "Prambanan, Sleman",
+      "address": "Groyokan, Sambirejo, Prambanan, Sleman",
+      "description": "Candi Hindu di perbukitan Gumuk Ijo dengan teras bertingkat dan pemandangan luas. Sore hari tempat ini tenang dan bagus untuk menunggu senja.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10-15 ribu perkiraan",
+      "budgetLevel": 1,
+      "hours": "Sekitar 08.00-17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore hari",
+      "mood": [
+        "tenang",
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Area hijau",
+        "Parkir"
+      ],
+      "image": "candi-ijo.jpg",
+      "mapsQuery": "Candi Ijo Sambirejo Prambanan Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Candi%20Ijo%20Sambirejo%20Prambanan%20Sleman"
+    },
+    {
+      "id": "candi-sambisari",
+      "name": "Candi Sambisari",
+      "category": "Wisata",
+      "area": "Kalasan, Sleman",
+      "address": "Jl. Candi Sambisari, Purwomartani, Kalasan, Sleman",
+      "description": "Candi Hindu abad ke-9 yang ditemukan terkubur lahar Merapi sehingga berdiri di cekungan tanah. Suasananya sepi dan cocok untuk wisata sejarah yang santai.",
+      "priceMin": 9750,
+      "priceMax": 9750,
+      "priceLabel": "Sekitar Rp10 ribu",
+      "budgetLevel": 1,
+      "hours": "Senin-Jumat sekitar 08.00-16.00, akhir pekan 07.00-17.00 WIB, cek lagi",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Area hijau",
+        "Parkir",
+        "Tiket terusan candi"
+      ],
+      "image": "candi-sambisari.jpg",
+      "mapsQuery": "Candi Sambisari Purwomartani Kalasan Sleman",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Candi%20Sambisari%20Purwomartani%20Kalasan%20Sleman"
+    },
+    {
+      "id": "kotagede",
+      "name": "Kotagede",
+      "category": "Wisata",
+      "area": "Kotagede, Kota Yogyakarta",
+      "address": "Kawasan Kotagede, Kota Yogyakarta",
+      "description": "Kawasan kota tua bekas ibu kota Mataram dengan Masjid Gedhe Mataram, makam raja, gang sempit, dan bengkel perak. Enak dijelajahi jalan kaki pada pagi hari.",
+      "priceMin": 0,
+      "priceMax": 20000,
+      "priceLabel": "Gratis-Rp20 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan terbuka, bengkel dan museum mengikuti jam masing-masing",
+      "bestTime": "Pagi hari",
+      "mood": [
+        "tenang",
+        "khas-jogja"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Wisata sejarah",
+        "Kerajinan perak",
+        "Spot foto"
+      ],
+      "image": "kotagede.jpg",
+      "mapsQuery": "Kotagede Yogyakarta Masjid Gedhe Mataram",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Kotagede%20Yogyakarta%20Masjid%20Gedhe%20Mataram"
+    },
+    {
+      "id": "obelix-hills",
+      "name": "Obelix Hills",
+      "category": "Santai",
+      "area": "Prambanan, Sleman",
+      "address": "Klumprit, Wukirharjo, Prambanan, Sleman, DI Yogyakarta",
+      "description": "Bukit batu di Prambanan dengan puluhan spot foto, ayunan, dan area duduk menghadap sunset serta city light Jogja. Suasananya ramai dan estetik, cocok nongkrong sore sampai malam bersama teman.",
+      "priceMin": 15000,
+      "priceMax": 25000,
+      "priceLabel": "Rp15–25 ribu",
+      "budgetLevel": 2,
+      "hours": "Senin–Jumat 10.00–21.00, akhir pekan 07.00–21.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Restoran",
+        "Live music",
+        "Parkir"
+      ],
+      "image": "obelix-hills.jpg",
+      "mapsQuery": "Obelix Hills Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Obelix%20Hills%20Yogyakarta"
+    },
+    {
+      "id": "obelix-sea-view",
+      "name": "Obelix Sea View",
+      "category": "Santai",
+      "area": "Purwosari, Gunungkidul",
+      "address": "Jl. Paralayang, Giricahyo, Purwosari, Gunungkidul, DI Yogyakarta",
+      "description": "Kawasan tebing di atas Pantai Parangtritis dengan panorama Samudra Hindia, amfiteater, kolam, dan spot foto senja. Tempat ini viral di media sosial untuk menikmati sunset dari ketinggian.",
+      "priceMin": 30000,
+      "priceMax": 50000,
+      "priceLabel": "Rp30–50 ribu",
+      "budgetLevel": 3,
+      "hours": "Senin–Kamis 09.00–21.00, Jumat–Minggu 08.00–22.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan",
+        "makan"
+      ],
+      "facilities": [
+        "Amfiteater",
+        "Kolam renang",
+        "Restoran",
+        "Spot foto"
+      ],
+      "image": "obelix-sea-view.jpg",
+      "mapsQuery": "Obelix Sea View Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Obelix%20Sea%20View%20Yogyakarta"
+    },
+    {
+      "id": "puncak-sosok",
+      "name": "Puncak Sosok",
+      "category": "Santai",
+      "area": "Pleret, Bantul",
+      "address": "Dusun Jambon, Bawuran, Pleret, Bantul, DI Yogyakarta",
+      "description": "Bukit pandang favorit anak muda untuk sunset, city light, kuliner lokal, dan live music sore sampai malam. Tiketnya murah dan suasananya santai seperti nongkrong di atas kota.",
+      "priceMin": 5000,
+      "priceMax": 5000,
+      "priceLabel": "Rp5 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari 06.00–23.00 WIB, live music sore kecuali Kamis, cek lagi sebelum berangkat",
+      "bestTime": "Sore sampai malam",
+      "mood": [
+        "ramai",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "makan"
+      ],
+      "facilities": [
+        "Live music",
+        "Kuliner lokal",
+        "Gardu pandang",
+        "Parkir"
+      ],
+      "image": "puncak-sosok.jpg",
+      "mapsQuery": "Puncak Sosok Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Puncak%20Sosok%20Yogyakarta"
+    },
+    {
+      "id": "pinus-becici",
+      "name": "Pinus Becici",
+      "category": "Santai",
+      "area": "Dlingo, Bantul",
+      "address": "Gunungcilik, Muntuk, Dlingo, Bantul, DI Yogyakarta",
+      "description": "Hutan pinus rindang dengan gardu pandang untuk melihat perbukitan dan matahari terbenam. Udaranya sejuk dan tenang, pas untuk duduk santai jauh dari keramaian kota.",
+      "priceMin": 2500,
+      "priceMax": 5000,
+      "priceLabel": "Rp2,5–5 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 08.00–22.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Hutan pinus",
+        "Gardu pandang",
+        "Area camping",
+        "Parkir"
+      ],
+      "image": "pinus-becici.jpg",
+      "mapsQuery": "Pinus Becici Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pinus%20Becici%20Yogyakarta"
+    },
+    {
+      "id": "seribu-batu-songgo-langit",
+      "name": "Seribu Batu Songgo Langit",
+      "category": "Santai",
+      "area": "Dlingo, Bantul",
+      "address": "Jl. Hutan Pinus Nganjir, Mangunan, Dlingo, Bantul, DI Yogyakarta",
+      "description": "Hutan pinus dengan rumah-rumah kayu kecil dan bebatuan yang terasa seperti negeri dongeng. Spot fotonya unik dan suasananya teduh untuk jalan santai.",
+      "priceMin": 5000,
+      "priceMax": 10000,
+      "priceLabel": "Rp5–10 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 06.00–21.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Rumah kayu",
+        "Glamping",
+        "Parkir"
+      ],
+      "image": "seribu-batu-songgo-langit.jpg",
+      "mapsQuery": "Seribu Batu Songgo Langit Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Seribu%20Batu%20Songgo%20Langit%20Yogyakarta"
+    },
+    {
+      "id": "watu-payung",
+      "name": "Watu Payung",
+      "category": "Santai",
+      "area": "Panggang, Gunungkidul",
+      "address": "Turunan, Girisuko, Panggang, Gunungkidul, DI Yogyakarta",
+      "description": "Formasi batu raksasa berbentuk payung di atas perbukitan dengan panorama lembah dan sungai di bawahnya. Tempat singkat yang fotogenik untuk singgah saat menjelajah Gunungkidul.",
+      "priceMin": 5000,
+      "priceMax": 10000,
+      "priceLabel": "Rp5–10 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari, jam kunjungan cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Spot foto",
+        "Gardu pandang",
+        "Parkir"
+      ],
+      "image": "watu-payung.jpg",
+      "mapsQuery": "Watu Payung Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Watu%20Payung%20Yogyakarta"
+    },
+    {
+      "id": "embung-nglanggeran",
+      "name": "Embung Nglanggeran",
+      "category": "Santai",
+      "area": "Patuk, Gunungkidul",
+      "address": "Nglanggeran Wetan, Nglanggeran, Patuk, Gunungkidul, DI Yogyakarta",
+      "description": "Telaga buatan di atas bukit dekat Gunung Api Purba, dikelilingi kebun buah dan pemandangan hijau. Enak untuk duduk santai, memancing, dan menikmati sore yang tenang.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari, jam kunjungan cek lagi sebelum berangkat",
+      "bestTime": "Sore hari",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai"
+      ],
+      "facilities": [
+        "Telaga",
+        "Kebun buah",
+        "Area duduk",
+        "Parkir"
+      ],
+      "image": "embung-nglanggeran.jpg",
+      "mapsQuery": "Embung Nglanggeran Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Embung%20Nglanggeran%20Yogyakarta"
+    },
+    {
+      "id": "gunung-api-purba-nglanggeran",
+      "name": "Gunung Api Purba Nglanggeran",
+      "category": "Santai",
+      "area": "Patuk, Gunungkidul",
+      "address": "Nglanggeran, Patuk, Gunungkidul, DI Yogyakarta",
+      "description": "Gunung api purba yang sudah tidak aktif dengan jalur pendakian batu dan panorama Gunungkidul dari puncak. Cocok untuk yang mau santai sambil bergerak dan berburu sunrise atau sunset.",
+      "priceMin": 15000,
+      "priceMax": 20000,
+      "priceLabel": "Rp15–20 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari 24 jam menurut sumber pengelola, cek lagi sebelum berangkat",
+      "bestTime": "Pagi untuk sunrise atau sore",
+      "mood": [
+        "estetik",
+        "tenang"
+      ],
+      "needs": [
+        "jalan-jalan",
+        "santai"
+      ],
+      "facilities": [
+        "Jalur pendakian",
+        "Area camping",
+        "Pemandu lokal",
+        "Parkir"
+      ],
+      "image": "gunung-api-purba-nglanggeran.jpg",
+      "mapsQuery": "Gunung Api Purba Nglanggeran Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gunung%20Api%20Purba%20Nglanggeran%20Yogyakarta"
+    },
+    {
+      "id": "pantai-kukup",
+      "name": "Pantai Kukup",
+      "category": "Santai",
+      "area": "Tanjungsari, Gunungkidul",
+      "address": "Kemadang, Tanjungsari, Gunungkidul, DI Yogyakarta",
+      "description": "Pantai pasir putih dengan laguna dangkal dan Pulau Karang Jumino yang dihubungkan jembatan. Airnya relatif tenang di laguna dan suasananya enak untuk duduk santai.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan 24 jam, datang saat terang, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Laguna",
+        "Jembatan karang",
+        "Warung",
+        "Parkir"
+      ],
+      "image": "pantai-kukup.jpg",
+      "mapsQuery": "Pantai Kukup Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai%20Kukup%20Yogyakarta"
+    },
+    {
+      "id": "pantai-baron",
+      "name": "Pantai Baron",
+      "category": "Santai",
+      "area": "Tanjungsari, Gunungkidul",
+      "address": "Kemadang, Tanjungsari, Gunungkidul, DI Yogyakarta",
+      "description": "Pantai dengan muara sungai, perahu nelayan, mercusuar, dan deretan warung seafood. Ramai dan khas pesisir Gunungkidul, enak untuk nongkrong sambil makan.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan 24 jam, loket dan warung umumnya pagi sampai sore, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "ramai",
+        "khas-jogja"
+      ],
+      "needs": [
+        "santai",
+        "makan"
+      ],
+      "facilities": [
+        "Warung seafood",
+        "Mercusuar",
+        "Perahu nelayan",
+        "Parkir"
+      ],
+      "image": "pantai-baron.jpg",
+      "mapsQuery": "Pantai Baron Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai%20Baron%20Yogyakarta"
+    },
+    {
+      "id": "pantai-ngobaran",
+      "name": "Pantai Ngobaran",
+      "category": "Santai",
+      "area": "Saptosari, Gunungkidul",
+      "address": "Kanigoro, Saptosari, Gunungkidul, DI Yogyakarta",
+      "description": "Pantai tebing dengan pura di tepi laut yang memberi suasana seperti Bali di Jogja. Pemandangan sunset dan karangnya estetik, dengan catatan menjaga sikap di area pura.",
+      "priceMin": 8000,
+      "priceMax": 15000,
+      "priceLabel": "Rp8–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Kawasan 24 jam, datang saat terang, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "estetik",
+        "khas-jogja"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Pura tebing",
+        "Spot foto",
+        "Warung",
+        "Parkir"
+      ],
+      "image": "pantai-ngobaran.jpg",
+      "mapsQuery": "Pantai Ngobaran Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Pantai%20Ngobaran%20Yogyakarta"
+    },
+    {
+      "id": "gumuk-pasir-parangkusumo",
+      "name": "Gumuk Pasir Parangkusumo",
+      "category": "Santai",
+      "area": "Kretek, Bantul",
+      "address": "Parangtritis, Kretek, Bantul, DI Yogyakarta",
+      "description": "Hamparan gumuk pasir luas menyerupai gurun di dekat Pantai Parangtritis. Pengunjung bisa berfoto, duduk santai saat sore, atau mencoba sandboarding dengan biaya tambahan.",
+      "priceMin": 10000,
+      "priceMax": 10000,
+      "priceLabel": "Rp10 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 06.00–19.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Sandboarding",
+        "Spot foto",
+        "Parkir"
+      ],
+      "image": "gumuk-pasir-parangkusumo.jpg",
+      "mapsQuery": "Gumuk Pasir Parangkusumo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Gumuk%20Pasir%20Parangkusumo%20Yogyakarta"
+    },
+    {
+      "id": "laguna-pantai-depok",
+      "name": "Laguna Pantai Depok",
+      "category": "Santai",
+      "area": "Kretek, Bantul",
+      "address": "Depok, Parangtritis, Kretek, Bantul, DI Yogyakarta",
+      "description": "Muara Sungai Opak yang tenang dengan latar Jembatan Kretek II dan pantulan cahaya senja di permukaan air. Spot sunset yang santai, dekat warung seafood Pantai Depok.",
+      "priceMin": 10000,
+      "priceMax": 15000,
+      "priceLabel": "Rp10–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 05.00–20.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "makan"
+      ],
+      "facilities": [
+        "Perahu laguna",
+        "Gazebo",
+        "Warung seafood",
+        "Parkir"
+      ],
+      "image": "laguna-pantai-depok.jpg",
+      "mapsQuery": "Laguna Pantai Depok Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Laguna%20Pantai%20Depok%20Yogyakarta"
+    },
+    {
+      "id": "waduk-sermo",
+      "name": "Waduk Sermo",
+      "category": "Santai",
+      "area": "Kokap, Kulon Progo",
+      "address": "Hargowilis, Kokap, Kulon Progo, DI Yogyakarta",
+      "description": "Waduk besar di perbukitan Menoreh dengan air tenang, perahu wisata, dan gardu pandang. Suasananya sejuk dan jauh dari kota, cocok piknik santai.",
+      "priceMin": 5000,
+      "priceMax": 10000,
+      "priceLabel": "Rp5–10 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 07.00–17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi atau sore",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai"
+      ],
+      "facilities": [
+        "Perahu wisata",
+        "Gardu pandang",
+        "Area camping",
+        "Parkir"
+      ],
+      "image": "waduk-sermo.jpg",
+      "mapsQuery": "Waduk Sermo Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Waduk%20Sermo%20Yogyakarta"
+    },
+    {
+      "id": "bukit-panguk-kediwung",
+      "name": "Bukit Panguk Kediwung",
+      "category": "Santai",
+      "area": "Dlingo, Bantul",
+      "address": "Kediwung, Mangunan, Dlingo, Bantul, DI Yogyakarta",
+      "description": "Gardu pandang di atas lembah Sungai Oyo yang terkenal dengan lautan kabut saat sunrise. Datang sebelum fajar untuk suasana negeri di atas awan yang tenang.",
+      "priceMin": 5000,
+      "priceMax": 11000,
+      "priceLabel": "Rp5–11 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari, jam kunjungan cek lagi sebelum berangkat",
+      "bestTime": "Sebelum sunrise",
+      "mood": [
+        "tenang",
+        "estetik"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Gardu pandang",
+        "Spot sunrise",
+        "Warung pagi",
+        "Parkir"
+      ],
+      "image": "bukit-panguk-kediwung.jpg",
+      "mapsQuery": "Bukit Panguk Kediwung Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Bukit%20Panguk%20Kediwung%20Yogyakarta"
+    },
+    {
+      "id": "teras-kaca-pantai-nguluran",
+      "name": "Teras Kaca Pantai Nguluran",
+      "category": "Santai",
+      "area": "Panggang, Gunungkidul",
+      "address": "Bolang, Girikarto, Panggang, Gunungkidul, DI Yogyakarta",
+      "description": "Teras kaca di tebing Pantai Nguluran untuk berfoto dengan latar Samudra Hindia dari ketinggian. Spotnya kecil tetapi ikonik dan sering muncul di media sosial.",
+      "priceMin": 10000,
+      "priceMax": 25000,
+      "priceLabel": "Rp10–25 ribu",
+      "budgetLevel": 2,
+      "hours": "Setiap hari sekitar 08.00–17.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Pagi sampai sore",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Teras kaca",
+        "Spot foto",
+        "Parkir"
+      ],
+      "image": "teras-kaca-pantai-nguluran.jpg",
+      "mapsQuery": "Teras Kaca Pantai Nguluran Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Teras%20Kaca%20Pantai%20Nguluran%20Yogyakarta"
+    },
+    {
+      "id": "paralayang-watugupit",
+      "name": "Paralayang Watugupit",
+      "category": "Santai",
+      "area": "Purwosari, Gunungkidul",
+      "address": "Watugupit, Giricahyo, Purwosari, Gunungkidul, DI Yogyakarta",
+      "description": "Bukit landasan paralayang di atas Parangtritis dengan panorama garis pantai selatan dan sunset tanpa halangan. Menonton paralayang lepas landas sambil duduk santai adalah daya tarik utamanya.",
+      "priceMin": 5000,
+      "priceMax": 15000,
+      "priceLabel": "Rp5–15 ribu",
+      "budgetLevel": 1,
+      "hours": "Setiap hari sekitar 08.00–20.00 WIB, cek lagi sebelum berangkat",
+      "bestTime": "Sore menjelang sunset",
+      "mood": [
+        "estetik",
+        "ramai"
+      ],
+      "needs": [
+        "santai",
+        "jalan-jalan"
+      ],
+      "facilities": [
+        "Paralayang tandem",
+        "Warung",
+        "Gardu pandang",
+        "Parkir"
+      ],
+      "image": "paralayang-watugupit.jpg",
+      "mapsQuery": "Paralayang Watugupit Yogyakarta",
+      "mapsUrl": "https://www.google.com/maps/search/?api=1&query=Paralayang%20Watugupit%20Yogyakarta"
+    }
+  ]
+}

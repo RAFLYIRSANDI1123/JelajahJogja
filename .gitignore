@@ -1,0 +1,13 @@
+# Local agent skills (not part of the static website)
+skills/
+
+# OS & editor artifacts
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
+
+# Dependencies & logs
+node_modules/
+*.log
